@@ -192,9 +192,9 @@ rollout UE5AC_Rollout "UE5 智能碰撞生成器 V2.0 Alpha" width:410 height:62
     spinner spPrepResolution "非流形预处理分辨率：" pos:[22,229] width:350 height:18 range:[20,100,100] type:#integer
     label lblUCXHint "顶点数限制单个 UCX；预处理分辨率影响非流形预处理精度与耗时。" pos:[22,249] width:360 height:14
 
-    groupBox grpUBX "UBX 自动盒体参数" pos:[10,272] width:390 height:88
-    spinner spUBXResolution "体素分辨率（长边格数）：" pos:[22,296] width:350 height:18 range:[8,96,32] type:#integer
-    spinner spMaxBoxes "目标 UBX 数量（不强制拉长盒体）：" pos:[22,326] width:350 height:18 range:[1,512,64] type:#integer
+    groupBox grpUBX "UBX 生成设置" pos:[10,272] width:390 height:88
+    spinner spUBXPrecision "生成精度（低=粗糙，高=精细）：" pos:[22,296] width:350 height:18 range:[1,10,5] type:#integer
+    label lblUBXHint "体素网格自动计算；低=盒体更少更粗，高=更贴合更精细。" pos:[22,324] width:360 height:16
 
     groupBox grpActions "生成" pos:[10,368] width:390 height:104
     button btnGenerateUCX "为所选模型生成 UCX" pos:[20,391] width:370 height:30
@@ -206,7 +206,7 @@ rollout UE5AC_Rollout "UE5 智能碰撞生成器 V2.0 Alpha" width:410 height:62
 
     button btnOpenTemp "打开临时目录" pos:[20,557] width:175 height:24
     button btnAbout "参数说明 / 关于" pos:[205,557] width:185 height:24
-    label lblFoot "UBX 使用完整 Object Transform；达到数量上限时不强制降分辨率扩大碰撞。" pos:[15,590] width:380 height:18
+    label lblFoot "UBX 体素自动计算；精度控制细节，不限制盒体数量。" pos:[15,590] width:380 height:18
 
     fn getPythonPath = edtPython.text
 
@@ -406,8 +406,7 @@ rollout UE5AC_Rollout "UE5 智能碰撞生成器 V2.0 Alpha" width:410 height:62
                         (
                             workerArgs = "--input " + (UE5AC_Quote inputObj) +
                                 " --output-dir " + (UE5AC_Quote outputDir) +
-                                " --resolution " + (spUBXResolution.value as string) +
-                                " --max-boxes " + (spMaxBoxes.value as string) +
+                                " --precision " + (spUBXPrecision.value as string) +
                                 " --progress-file " + (UE5AC_Quote progressPath) +
                                 " --log " + (UE5AC_Quote logPath)
                         )
@@ -621,7 +620,7 @@ rollout UE5AC_Rollout "UE5 智能碰撞生成器 V2.0 Alpha" width:410 height:62
 
     on btnAbout pressed do
     (
-        messageBox "UE5 智能碰撞生成器 V2.0 Alpha\n\nUCX 参数：\n1. 每个凸包最大顶点数：控制每个凸包的几何复杂度。值低更轻但更粗；值高更贴合但面数/计算量增加。\n2. 非流形预处理分辨率：仅对 CoACD 自动预处理阶段有影响。值高保留更多几何细节，但更慢、占用更多内存。建议范围 20-100。\n\n进度条：显示导出、读取、分解、写出和导入等阶段。CoACD 原生调用没有百分比回调，因此核心计算期间显示动态滚动条，而不是伪造数字百分比。\n\nUBX：使用完整 objectTransform（包含 Object Offset、Node Transform 和父级变换）进行输入/输出坐标转换；Box 创建和 Transform 赋值强制使用 World 坐标系。重要：3ds Max Box primitive 的位置原点是底面中心，而后台 CSV 给出几何体积中心，因此创建时会沿源对象变换后的局部 Z 轴向下补偿半个高度。诊断日志比较实际几何 AABB 中心与理论中心，并单独记录 Box 底面中心 Pivot。后台按网格连通组件独立体素化。数量上限是目标预算：若必须跨越空隙或明显扩大盒体才能达标，则保留更多盒体并在日志警告，不再自动降低体素分辨率制造过长 UBX。检测到剪切时跳过 UBX。诊断信息保存在每个任务目录的 ubx_coordinate_debug.txt。\n\n注意：首次测试请用复制的模型；检查碰撞位置、尺寸和 UE5 导入结果。" title:"参数说明 / 关于"
+        messageBox "UE5 智能碰撞生成器 V2.0 Alpha\n\nUCX 参数：\n1. 每个凸包最大顶点数：控制单个凸包的几何复杂度。值低更轻但更粗；值高更贴合但面数/计算量增加。\n2. 非流形预处理分辨率：仅影响 CoACD 的自动预处理。值高保留更多细节，但更慢、占用更多内存。\n\n进度条：显示导出、读取、分解、写出和导入阶段。CoACD 核心计算期间显示动态滚动条。\n\nUBX 生成精度：只需设置 1-10。低值生成较少、较粗的盒体；高值更贴合模型细节，通常生成更多盒体且计算更慢。体素网格分辨率由后台根据精度和每个连通部件的三角面数量自动计算，不需要手动设置体素分辨率；也不再设置或强制限制 UBX 数量。\n\nUBX 使用完整 objectTransform（包含 Object Offset、Node Transform 和父级变换）进行坐标转换。Box 创建时会补偿 3ds Max Box primitive 的底面中心 Pivot。后台按连通组件独立体素化，并使用外围空白层进行外部空间填充。检测到剪切时跳过 UBX。诊断信息保存在任务目录的 ubx_coordinate_debug.txt。\n\n首次测试请使用模型副本，并检查碰撞位置、尺寸及 UE5 导入结果。" title:"参数说明 / 关于"
     )
 
     on UE5AC_Rollout open do
