@@ -1,0 +1,1988 @@
+Source node: SM_Building_Warehouse02_Wall02_LOD008
+Node transform: (matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+Object transform: (matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+Object offset pos=[0,0,0] rot=(quat 0 0 0 1) scale=[1,1,1]
+Snapshot world bounds: min=[-800,-64.9998,-0.756361] max=[0.000671387,155.596,826.715]
+Recovered object bounds: min=[-800,-64.9998,-0.756361] max=[0.000671387,155.596,826.715]
+Rebase originShift (object space): [-400,45.2981,412.979]
+Vertex count=1082 Face count=2064
+
+[WORLD-SPACE BOX CHECK] Box 0
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-741.393,-14.9998,724.706] size=[117.215,30.0001,204.018]
+Expected geometric world center=[-741.393,-14.9998,724.706]; actual geometric world center=[-741.393,-14.9998,724.706]; center delta=[0,0,0]
+Actual Box base-center pivot=[-741.393,-14.9998,622.697]; expected base-center pivot=[-741.393,-14.9998,622.697]
+Expected world AABB min=[-800,-29.9998,622.697] max=[-682.785,0.000312805,826.715]
+Actual world AABB min=[-800,-29.9998,622.697] max=[-682.785,0.000312805,826.715]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 1
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-400,-18.4779,561.236] size=[800,93.0437,124.971]
+Expected geometric world center=[-400,-18.4779,561.236]; actual geometric world center=[-400,-18.4779,561.236]; center delta=[0,0,0]
+Actual Box base-center pivot=[-400,-18.4779,498.751]; expected base-center pivot=[-400,-18.4779,498.751]
+Expected world AABB min=[-800,-64.9998,498.751] max=[0.000427246,28.0439,623.722]
+Actual world AABB min=[-800,-64.9998,498.751] max=[0.000427246,28.0439,623.722]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 2
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-743.437,-14.9998,250.012] size=[113.126,30.0002,500.025]
+Expected geometric world center=[-743.437,-14.9998,250.012]; actual geometric world center=[-743.437,-14.9998,250.012]; center delta=[0,0,0]
+Actual Box base-center pivot=[-743.437,-14.9998,0]; expected base-center pivot=[-743.437,-14.9998,0]
+Expected world AABB min=[-800,-29.9999,0] max=[-686.874,0.000244141,500.025]
+Actual world AABB min=[-800,-29.9999,0] max=[-686.874,0.000244141,500.025]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 3
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-743.825,-3.67599,0.999207] size=[112.35,16.8719,3.51093]
+Expected geometric world center=[-743.825,-3.67599,0.999207]; actual geometric world center=[-743.825,-3.67599,0.999207]; center delta=[0,0,0]
+Actual Box base-center pivot=[-743.825,-3.67599,-0.756261]; expected base-center pivot=[-743.825,-3.67599,-0.756261]
+Expected world AABB min=[-800,-12.1119,-0.756261] max=[-687.65,4.75995,2.75467]
+Actual world AABB min=[-800,-12.1119,-0.756261] max=[-687.65,4.75995,2.75467]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 4
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-743.825,3.34587,11.0775] size=[112.35,2.82815,16.6455]
+Expected geometric world center=[-743.825,3.34587,11.0775]; actual geometric world center=[-743.825,3.34587,11.0775]; center delta=[0,0,0]
+Actual Box base-center pivot=[-743.825,3.34587,2.75469]; expected base-center pivot=[-743.825,3.34587,2.75469]
+Expected world AABB min=[-800,1.9318,2.75469] max=[-687.65,4.75995,19.4002]
+Actual world AABB min=[-800,1.9318,2.75469] max=[-687.65,4.75995,19.4002]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 5
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-743.825,-1.57913,18.0993] size=[112.35,7.02187,2.60179]
+Expected geometric world center=[-743.825,-1.57913,18.0993]; actual geometric world center=[-743.825,-1.57913,18.0993]; center delta=[0,0,0]
+Actual Box base-center pivot=[-743.825,-1.57913,16.7984]; expected base-center pivot=[-743.825,-1.57913,16.7984]
+Expected world AABB min=[-800,-5.09007,16.7984] max=[-687.65,1.9318,19.4002]
+Actual world AABB min=[-800,-5.09007,16.7984] max=[-687.65,1.9318,19.4002]
+AABB min delta=[0,0,0] max delta=[0,0,-1.90735e-06]
+
+[WORLD-SPACE BOX CHECK] Box 6
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-743.775,-33.2022,9.32199] size=[112.45,3.51406,20.1567]
+Expected geometric world center=[-743.775,-33.2022,9.32199]; actual geometric world center=[-743.775,-33.2022,9.32199]; center delta=[0,0,0]
+Actual Box base-center pivot=[-743.775,-33.2022,-0.756348]; expected base-center pivot=[-743.775,-33.2022,-0.756348]
+Expected world AABB min=[-800,-34.9592,-0.756348] max=[-687.55,-31.4452,19.4003]
+Actual world AABB min=[-800,-34.9592,-0.756348] max=[-687.55,-31.4452,19.4003]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 7
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-743.775,-28.8238,18.1071] size=[112.45,5.24266,2.5864]
+Expected geometric world center=[-743.775,-28.8238,18.1071]; actual geometric world center=[-743.775,-28.8238,18.1071]; center delta=[0,0,0]
+Actual Box base-center pivot=[-743.775,-28.8238,16.8139]; expected base-center pivot=[-743.775,-28.8238,16.8139]
+Expected world AABB min=[-800,-31.4452,16.8139] max=[-687.55,-26.2025,19.4003]
+Actual world AABB min=[-800,-31.4452,16.8139] max=[-687.55,-26.2025,19.4003]
+AABB min delta=[0,0,0] max delta=[0,0,-1.90735e-06]
+
+[WORLD-SPACE BOX CHECK] Box 8
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-727.775,76.4384,473.487] size=[9.40924,157.505,3.75806]
+Expected geometric world center=[-727.775,76.4384,473.487]; actual geometric world center=[-727.775,76.4384,473.487]; center delta=[0,0,0]
+Actual Box base-center pivot=[-727.775,76.4384,471.608]; expected base-center pivot=[-727.775,76.4384,471.608]
+Expected world AABB min=[-732.48,-2.31433,471.608] max=[-723.071,155.191,475.366]
+Actual world AABB min=[-732.48,-2.31433,471.608] max=[-723.071,155.191,475.366]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 9
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-727.775,133.39,485.878] size=[9.40918,34.5433,9.86951]
+Expected geometric world center=[-727.775,133.39,485.878]; actual geometric world center=[-727.775,133.39,485.878]; center delta=[0,0,0]
+Actual Box base-center pivot=[-727.775,133.39,480.944]; expected base-center pivot=[-727.775,133.39,480.944]
+Expected world AABB min=[-732.48,116.118,480.944] max=[-723.071,150.661,490.813]
+Actual world AABB min=[-732.48,116.118,480.944] max=[-723.071,150.661,490.813]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 10
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-727.775,153.129,483.411] size=[9.40918,4.93476,4.93476]
+Expected geometric world center=[-727.775,153.129,483.411]; actual geometric world center=[-727.775,153.129,483.411]; center delta=[0,0,0]
+Actual Box base-center pivot=[-727.775,153.129,480.944]; expected base-center pivot=[-727.775,153.129,480.944]
+Expected world AABB min=[-732.48,150.661,480.944] max=[-723.071,155.596,485.878]
+Actual world AABB min=[-732.48,150.661,480.944] max=[-723.071,155.596,485.878]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 11
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-727.775,93.9115,490.813] size=[9.40918,34.5433,9.86951]
+Expected geometric world center=[-727.775,93.9115,490.813]; actual geometric world center=[-727.775,93.9115,490.813]; center delta=[0,0,0]
+Actual Box base-center pivot=[-727.775,93.9115,485.878]; expected base-center pivot=[-727.775,93.9115,485.878]
+Expected world AABB min=[-732.48,76.6399,485.878] max=[-723.071,111.183,495.748]
+Actual world AABB min=[-732.48,76.6399,485.878] max=[-723.071,111.183,495.748]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 12
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-727.775,113.651,488.346] size=[9.40918,4.93476,4.93476]
+Expected geometric world center=[-727.775,113.651,488.346]; actual geometric world center=[-727.775,113.651,488.346]; center delta=[0,0,0]
+Actual Box base-center pivot=[-727.775,113.651,485.878]; expected base-center pivot=[-727.775,113.651,485.878]
+Expected world AABB min=[-732.48,111.183,485.878] max=[-723.071,116.118,490.813]
+Actual world AABB min=[-732.48,111.183,485.878] max=[-723.071,116.118,490.813]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 13
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-727.775,54.4335,495.748] size=[9.40918,34.5433,9.86951]
+Expected geometric world center=[-727.775,54.4335,495.748]; actual geometric world center=[-727.775,54.4335,495.748]; center delta=[0,0,0]
+Actual Box base-center pivot=[-727.775,54.4335,490.813]; expected base-center pivot=[-727.775,54.4335,490.813]
+Expected world AABB min=[-732.48,37.1618,490.813] max=[-723.071,71.7051,500.683]
+Actual world AABB min=[-732.48,37.1618,490.813] max=[-723.071,71.7051,500.683]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 14
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-727.775,74.1725,493.281] size=[9.40918,4.93476,4.93476]
+Expected geometric world center=[-727.775,74.1725,493.281]; actual geometric world center=[-727.775,74.1725,493.281]; center delta=[0,0,0]
+Actual Box base-center pivot=[-727.775,74.1725,490.813]; expected base-center pivot=[-727.775,74.1725,490.813]
+Expected world AABB min=[-732.48,71.7051,490.813] max=[-723.071,76.6399,495.748]
+Actual world AABB min=[-732.48,71.7051,490.813] max=[-723.071,76.6399,495.748]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 15
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-727.775,14.9554,500.38] size=[9.40918,34.5433,9.26336]
+Expected geometric world center=[-727.775,14.9554,500.38]; actual geometric world center=[-727.775,14.9554,500.38]; center delta=[0,0,0]
+Actual Box base-center pivot=[-727.775,14.9554,495.748]; expected base-center pivot=[-727.775,14.9554,495.748]
+Expected world AABB min=[-732.48,-2.31623,495.748] max=[-723.071,32.2271,505.011]
+Actual world AABB min=[-732.48,-2.31623,495.748] max=[-723.071,32.2271,505.011]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 16
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-727.775,34.6944,498.215] size=[9.40918,4.93476,4.93476]
+Expected geometric world center=[-727.775,34.6944,498.215]; actual geometric world center=[-727.775,34.6944,498.215]; center delta=[0,0,0]
+Actual Box base-center pivot=[-727.775,34.6944,495.748]; expected base-center pivot=[-727.775,34.6944,495.748]
+Expected world AABB min=[-732.48,32.2271,495.748] max=[-723.071,37.1618,500.683]
+Actual world AABB min=[-732.48,32.2271,495.748] max=[-723.071,37.1618,500.683]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 17
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-727.775,150.111,479.408] size=[7.94141,3.75801,8.08347]
+Expected geometric world center=[-727.775,150.111,479.408]; actual geometric world center=[-727.775,150.111,479.408]; center delta=[0,0,0]
+Actual Box base-center pivot=[-727.775,150.111,475.366]; expected base-center pivot=[-727.775,150.111,475.366]
+Expected world AABB min=[-731.746,148.232,475.366] max=[-723.805,151.99,483.45]
+Actual world AABB min=[-731.746,148.232,475.366] max=[-723.805,151.99,483.45]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 18
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-728.235,20.9728,487.8] size=[6.04993,36.5804,27.2404]
+Expected geometric world center=[-728.235,20.9728,487.8]; actual geometric world center=[-728.235,20.9728,487.8]; center delta=[0,0,0]
+Actual Box base-center pivot=[-728.235,20.9728,474.18]; expected base-center pivot=[-728.235,20.9728,474.18]
+Expected world AABB min=[-731.26,2.68255,474.18] max=[-725.21,39.263,501.42]
+Actual world AABB min=[-731.26,2.68255,474.18] max=[-725.21,39.263,501.42]
+AABB min delta=[0,0,0] max delta=[0,0,3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 19
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-728.235,57.5532,485.611] size=[6.04993,36.5804,22.8628]
+Expected geometric world center=[-728.235,57.5532,485.611]; actual geometric world center=[-728.235,57.5532,485.611]; center delta=[0,0,0]
+Actual Box base-center pivot=[-728.235,57.5532,474.18]; expected base-center pivot=[-728.235,57.5532,474.18]
+Expected world AABB min=[-731.26,39.263,474.18] max=[-725.21,75.8434,497.043]
+Actual world AABB min=[-731.26,39.263,474.18] max=[-725.21,75.8434,497.043]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 20
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-728.235,94.1336,483.325] size=[6.04993,36.5804,18.2902]
+Expected geometric world center=[-728.235,94.1336,483.325]; actual geometric world center=[-728.235,94.1336,483.325]; center delta=[0,0,0]
+Actual Box base-center pivot=[-728.235,94.1336,474.18]; expected base-center pivot=[-728.235,94.1336,474.18]
+Expected world AABB min=[-731.26,75.8434,474.18] max=[-725.21,112.424,492.47]
+Actual world AABB min=[-731.26,75.8434,474.18] max=[-725.21,112.424,492.47]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 21
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-728.235,130.714,481.039] size=[6.04993,36.5804,13.7177]
+Expected geometric world center=[-728.235,130.714,481.039]; actual geometric world center=[-728.235,130.714,481.039]; center delta=[0,0,0]
+Actual Box base-center pivot=[-728.235,130.714,474.18]; expected base-center pivot=[-728.235,130.714,474.18]
+Expected world AABB min=[-731.26,112.424,474.18] max=[-725.21,149.004,487.898]
+Actual world AABB min=[-731.26,112.424,474.18] max=[-725.21,149.004,487.898]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 22
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-401.653,34.4355,487.176] size=[648.405,60.788,25.1587]
+Expected geometric world center=[-401.653,34.4355,487.176]; actual geometric world center=[-401.653,34.4355,487.176]; center delta=[0,0,0]
+Actual Box base-center pivot=[-401.653,34.4355,474.597]; expected base-center pivot=[-401.653,34.4355,474.597]
+Expected world AABB min=[-725.855,4.04147,474.597] max=[-77.4501,64.8294,499.755]
+Actual world AABB min=[-725.855,4.04147,474.597] max=[-77.4501,64.8294,499.755]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 23
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-401.653,101.93,484.728] size=[648.405,74.201,20.2627]
+Expected geometric world center=[-401.653,101.93,484.728]; actual geometric world center=[-401.653,101.93,484.728]; center delta=[0,0,0]
+Actual Box base-center pivot=[-401.653,101.93,474.597]; expected base-center pivot=[-401.653,101.93,474.597]
+Expected world AABB min=[-725.855,64.8295,474.597] max=[-77.4501,139.03,494.859]
+Actual world AABB min=[-725.855,64.8295,474.597] max=[-77.4501,139.03,494.859]
+AABB min delta=[0,0,0] max delta=[0,0,3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 24
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-401.652,144.286,479.793] size=[644.854,11.2541,13.8995]
+Expected geometric world center=[-401.652,144.286,479.793]; actual geometric world center=[-401.652,144.286,479.793]; center delta=[0,0,0]
+Actual Box base-center pivot=[-401.652,144.286,472.844]; expected base-center pivot=[-401.652,144.286,472.844]
+Expected world AABB min=[-724.079,138.659,472.844] max=[-79.2249,149.913,486.743]
+Actual world AABB min=[-724.079,138.659,472.844] max=[-79.2249,149.913,486.743]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 25
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-710.281,-0.325577,449.879] size=[14.2488,3.97985,60.6332]
+Expected geometric world center=[-710.281,-0.325577,449.879]; actual geometric world center=[-710.281,-0.325577,449.879]; center delta=[0,0,0]
+Actual Box base-center pivot=[-710.281,-0.325577,419.563]; expected base-center pivot=[-710.281,-0.325577,419.563]
+Expected world AABB min=[-717.406,-2.3155,419.563] max=[-703.157,1.66435,480.196]
+Actual world AABB min=[-717.406,-2.3155,419.563] max=[-703.157,1.66435,480.196]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 26
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-713.209,2.32137,451.399] size=[5.84601,1.44101,46.1122]
+Expected geometric world center=[-713.209,2.32137,451.399]; actual geometric world center=[-713.209,2.32137,451.399]; center delta=[0,0,0]
+Actual Box base-center pivot=[-713.209,2.32137,428.343]; expected base-center pivot=[-713.209,2.32137,428.343]
+Expected world AABB min=[-716.132,1.60087,428.343] max=[-710.286,3.04187,474.455]
+Actual world AABB min=[-716.132,1.60087,428.343] max=[-710.286,3.04187,474.455]
+AABB min delta=[0,0,0] max delta=[0,0,3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 27
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-711.047,5.14553,451.399] size=[1.52299,4.20732,46.1122]
+Expected geometric world center=[-711.047,5.14553,451.399]; actual geometric world center=[-711.047,5.14553,451.399]; center delta=[0,0,0]
+Actual Box base-center pivot=[-711.047,5.14553,428.343]; expected base-center pivot=[-711.047,5.14553,428.343]
+Expected world AABB min=[-711.809,3.04187,428.343] max=[-710.286,7.24919,474.455]
+Actual world AABB min=[-711.809,3.04187,428.343] max=[-710.286,7.24919,474.455]
+AABB min delta=[0,0,0] max delta=[0,0,3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 28
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-708.238,9.66416,433.332] size=[4.13377,16.5351,8.26753]
+Expected geometric world center=[-708.238,9.66416,433.332]; actual geometric world center=[-708.238,9.66416,433.332]; center delta=[0,0,3.05176e-05]
+Actual Box base-center pivot=[-708.238,9.66416,429.198]; expected base-center pivot=[-708.238,9.66416,429.198]
+Expected world AABB min=[-710.305,1.39662,429.198] max=[-706.171,17.9317,437.466]
+Actual world AABB min=[-710.305,1.39662,429.198] max=[-706.171,17.9317,437.466]
+AABB min delta=[0,0,0] max delta=[0,0,3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 29
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-705.753,11.731,431.265] size=[0.836082,12.4013,4.13377]
+Expected geometric world center=[-705.753,11.731,431.265]; actual geometric world center=[-705.753,11.731,431.265]; center delta=[0,0,0]
+Actual Box base-center pivot=[-705.753,11.731,429.198]; expected base-center pivot=[-705.753,11.731,429.198]
+Expected world AABB min=[-706.171,5.53039,429.198] max=[-705.335,17.9317,433.332]
+Actual world AABB min=[-706.171,5.53039,429.198] max=[-705.335,17.9317,433.332]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 30
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-705.753,24.1323,435.399] size=[0.836082,20.6688,4.13377]
+Expected geometric world center=[-705.753,24.1323,435.399]; actual geometric world center=[-705.753,24.1323,435.399]; center delta=[0,0,-3.05176e-05]
+Actual Box base-center pivot=[-705.753,24.1323,433.332]; expected base-center pivot=[-705.753,24.1323,433.332]
+Expected world AABB min=[-706.171,13.7979,433.332] max=[-705.335,34.4668,437.466]
+Actual world AABB min=[-706.171,13.7979,433.332] max=[-705.335,34.4668,437.466]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 31
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-708.238,26.1992,437.466] size=[4.13377,16.5351,8.26753]
+Expected geometric world center=[-708.238,26.1992,437.466]; actual geometric world center=[-708.238,26.1992,437.466]; center delta=[0,0,3.05176e-05]
+Actual Box base-center pivot=[-708.238,26.1992,433.332]; expected base-center pivot=[-708.238,26.1992,433.332]
+Expected world AABB min=[-710.305,17.9317,433.332] max=[-706.171,34.4668,441.599]
+Actual world AABB min=[-710.305,17.9317,433.332] max=[-706.171,34.4668,441.599]
+AABB min delta=[0,0,0] max delta=[0,0,3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 32
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-708.238,15.8648,439.532] size=[4.13377,4.13377,4.13377]
+Expected geometric world center=[-708.238,15.8648,439.532]; actual geometric world center=[-708.238,15.8648,439.532]; center delta=[0,0,0]
+Actual Box base-center pivot=[-708.238,15.8648,437.466]; expected base-center pivot=[-708.238,15.8648,437.466]
+Expected world AABB min=[-710.305,13.7979,437.466] max=[-706.171,17.9317,441.599]
+Actual world AABB min=[-710.305,13.7979,437.466] max=[-706.171,17.9317,441.599]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 33
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-705.753,36.5336,439.532] size=[0.836082,20.6688,4.13377]
+Expected geometric world center=[-705.753,36.5336,439.532]; actual geometric world center=[-705.753,36.5336,439.532]; center delta=[0,0,0]
+Actual Box base-center pivot=[-705.753,36.5336,437.466]; expected base-center pivot=[-705.753,36.5336,437.466]
+Expected world AABB min=[-706.171,26.1992,437.466] max=[-705.335,46.8681,441.599]
+Actual world AABB min=[-706.171,26.1992,437.466] max=[-705.335,46.8681,441.599]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 34
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-708.238,40.6674,441.599] size=[4.13377,12.4013,8.26753]
+Expected geometric world center=[-708.238,40.6674,441.599]; actual geometric world center=[-708.238,40.6674,441.599]; center delta=[0,0,0]
+Actual Box base-center pivot=[-708.238,40.6674,437.466]; expected base-center pivot=[-708.238,40.6674,437.466]
+Expected world AABB min=[-710.305,34.4668,437.466] max=[-706.171,46.8681,445.733]
+Actual world AABB min=[-710.305,34.4668,437.466] max=[-706.171,46.8681,445.733]
+AABB min delta=[0,0,0] max delta=[0,0,3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 35
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-708.238,32.3999,443.666] size=[4.13377,4.13377,4.13377]
+Expected geometric world center=[-708.238,32.3999,443.666]; actual geometric world center=[-708.238,32.3999,443.666]; center delta=[0,0,0]
+Actual Box base-center pivot=[-708.238,32.3999,441.599]; expected base-center pivot=[-708.238,32.3999,441.599]
+Expected world AABB min=[-710.305,30.333,441.599] max=[-706.171,34.4668,445.733]
+Actual world AABB min=[-710.305,30.333,441.599] max=[-706.171,34.4668,445.733]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 36
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-705.753,48.9349,443.666] size=[0.836082,20.6688,4.13377]
+Expected geometric world center=[-705.753,48.9349,443.666]; actual geometric world center=[-705.753,48.9349,443.666]; center delta=[0,0,0]
+Actual Box base-center pivot=[-705.753,48.9349,441.599]; expected base-center pivot=[-705.753,48.9349,441.599]
+Expected world AABB min=[-706.171,38.6005,441.599] max=[-705.335,59.2694,445.733]
+Actual world AABB min=[-706.171,38.6005,441.599] max=[-705.335,59.2694,445.733]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 37
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-708.238,53.0687,445.733] size=[4.13377,12.4013,8.26753]
+Expected geometric world center=[-708.238,53.0687,445.733]; actual geometric world center=[-708.238,53.0687,445.733]; center delta=[0,0,3.05176e-05]
+Actual Box base-center pivot=[-708.238,53.0687,441.599]; expected base-center pivot=[-708.238,53.0687,441.599]
+Expected world AABB min=[-710.305,46.8681,441.599] max=[-706.171,59.2694,449.867]
+Actual world AABB min=[-710.305,46.8681,441.599] max=[-706.171,59.2694,449.867]
+AABB min delta=[0,0,0] max delta=[0,0,3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 38
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-708.238,44.8012,447.8] size=[4.13377,4.13377,4.13377]
+Expected geometric world center=[-708.238,44.8012,447.8]; actual geometric world center=[-708.238,44.8012,447.8]; center delta=[0,0,-3.05176e-05]
+Actual Box base-center pivot=[-708.238,44.8012,445.733]; expected base-center pivot=[-708.238,44.8012,445.733]
+Expected world AABB min=[-710.305,42.7343,445.733] max=[-706.171,46.8681,449.867]
+Actual world AABB min=[-710.305,42.7343,445.733] max=[-706.171,46.8681,449.867]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 39
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-705.753,65.47,447.8] size=[0.836082,20.6688,4.13377]
+Expected geometric world center=[-705.753,65.47,447.8]; actual geometric world center=[-705.753,65.47,447.8]; center delta=[0,0,-3.05176e-05]
+Actual Box base-center pivot=[-705.753,65.47,445.733]; expected base-center pivot=[-705.753,65.47,445.733]
+Expected world AABB min=[-706.171,55.1356,445.733] max=[-705.335,75.8044,449.867]
+Actual world AABB min=[-706.171,55.1356,445.733] max=[-705.335,75.8044,449.867]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 40
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-708.238,67.5369,449.867] size=[4.13377,16.5351,8.26753]
+Expected geometric world center=[-708.238,67.5369,449.867]; actual geometric world center=[-708.238,67.5369,449.867]; center delta=[0,0,0]
+Actual Box base-center pivot=[-708.238,67.5369,445.733]; expected base-center pivot=[-708.238,67.5369,445.733]
+Expected world AABB min=[-710.305,59.2694,445.733] max=[-706.171,75.8044,454.001]
+Actual world AABB min=[-710.305,59.2694,445.733] max=[-706.171,75.8044,454.001]
+AABB min delta=[0,0,0] max delta=[0,0,3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 41
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-708.238,57.2025,451.934] size=[4.13377,4.13377,4.13377]
+Expected geometric world center=[-708.238,57.2025,451.934]; actual geometric world center=[-708.238,57.2025,451.934]; center delta=[0,0,0]
+Actual Box base-center pivot=[-708.238,57.2025,449.867]; expected base-center pivot=[-708.238,57.2025,449.867]
+Expected world AABB min=[-710.305,55.1356,449.867] max=[-706.171,59.2694,454.001]
+Actual world AABB min=[-710.305,55.1356,449.867] max=[-706.171,59.2694,454.001]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 42
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-705.753,77.8713,451.934] size=[0.836082,20.6688,4.13377]
+Expected geometric world center=[-705.753,77.8713,451.934]; actual geometric world center=[-705.753,77.8713,451.934]; center delta=[0,0,0]
+Actual Box base-center pivot=[-705.753,77.8713,449.867]; expected base-center pivot=[-705.753,77.8713,449.867]
+Expected world AABB min=[-706.171,67.5369,449.867] max=[-705.335,88.2057,454.001]
+Actual world AABB min=[-706.171,67.5369,449.867] max=[-705.335,88.2057,454.001]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 43
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-708.238,82.0051,454.001] size=[4.13377,12.4013,8.26753]
+Expected geometric world center=[-708.238,82.0051,454.001]; actual geometric world center=[-708.238,82.0051,454.001]; center delta=[0,0,0]
+Actual Box base-center pivot=[-708.238,82.0051,449.867]; expected base-center pivot=[-708.238,82.0051,449.867]
+Expected world AABB min=[-710.305,75.8044,449.867] max=[-706.171,88.2057,458.134]
+Actual world AABB min=[-710.305,75.8044,449.867] max=[-706.171,88.2057,458.134]
+AABB min delta=[0,0,0] max delta=[0,0,3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 44
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-708.238,73.7375,456.067] size=[4.13377,4.13377,4.13377]
+Expected geometric world center=[-708.238,73.7375,456.067]; actual geometric world center=[-708.238,73.7375,456.067]; center delta=[0,0,-3.05176e-05]
+Actual Box base-center pivot=[-708.238,73.7375,454.001]; expected base-center pivot=[-708.238,73.7375,454.001]
+Expected world AABB min=[-710.305,71.6707,454.001] max=[-706.171,75.8044,458.134]
+Actual world AABB min=[-710.305,71.6707,454.001] max=[-706.171,75.8044,458.134]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 45
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-705.753,90.2726,456.067] size=[0.836082,20.6688,4.13377]
+Expected geometric world center=[-705.753,90.2726,456.067]; actual geometric world center=[-705.753,90.2726,456.067]; center delta=[0,0,-3.05176e-05]
+Actual Box base-center pivot=[-705.753,90.2726,454.001]; expected base-center pivot=[-705.753,90.2726,454.001]
+Expected world AABB min=[-706.171,79.9382,454.001] max=[-705.335,100.607,458.134]
+Actual world AABB min=[-706.171,79.9382,454.001] max=[-705.335,100.607,458.134]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 46
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-708.238,94.4064,458.134] size=[4.13377,12.4013,8.26753]
+Expected geometric world center=[-708.238,94.4064,458.134]; actual geometric world center=[-708.238,94.4064,458.134]; center delta=[0,0,3.05176e-05]
+Actual Box base-center pivot=[-708.238,94.4064,454.001]; expected base-center pivot=[-708.238,94.4064,454.001]
+Expected world AABB min=[-710.305,88.2057,454.001] max=[-706.171,100.607,462.268]
+Actual world AABB min=[-710.305,88.2057,454.001] max=[-706.171,100.607,462.268]
+AABB min delta=[0,0,0] max delta=[0,0,3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 47
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-708.238,86.1388,460.201] size=[4.13377,4.13377,4.13377]
+Expected geometric world center=[-708.238,86.1388,460.201]; actual geometric world center=[-708.238,86.1388,460.201]; center delta=[0,0,-3.05176e-05]
+Actual Box base-center pivot=[-708.238,86.1388,458.134]; expected base-center pivot=[-708.238,86.1388,458.134]
+Expected world AABB min=[-710.305,84.072,458.134] max=[-706.171,88.2057,462.268]
+Actual world AABB min=[-710.305,84.072,458.134] max=[-706.171,88.2057,462.268]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 48
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-705.753,106.808,460.201] size=[0.836082,20.6688,4.13377]
+Expected geometric world center=[-705.753,106.808,460.201]; actual geometric world center=[-705.753,106.808,460.201]; center delta=[0,0,-3.05176e-05]
+Actual Box base-center pivot=[-705.753,106.808,458.134]; expected base-center pivot=[-705.753,106.808,458.134]
+Expected world AABB min=[-706.171,96.4733,458.134] max=[-705.335,117.142,462.268]
+Actual world AABB min=[-706.171,96.4733,458.134] max=[-705.335,117.142,462.268]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 49
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-708.238,108.875,462.268] size=[4.13377,16.5351,8.26753]
+Expected geometric world center=[-708.238,108.875,462.268]; actual geometric world center=[-708.238,108.875,462.268]; center delta=[0,0,0]
+Actual Box base-center pivot=[-708.238,108.875,458.134]; expected base-center pivot=[-708.238,108.875,458.134]
+Expected world AABB min=[-710.305,100.607,458.134] max=[-706.171,117.142,466.402]
+Actual world AABB min=[-710.305,100.607,458.134] max=[-706.171,117.142,466.402]
+AABB min delta=[0,0,0] max delta=[0,0,3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 50
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-708.238,98.5401,464.335] size=[4.13377,4.13377,4.13377]
+Expected geometric world center=[-708.238,98.5401,464.335]; actual geometric world center=[-708.238,98.5401,464.335]; center delta=[0,0,0]
+Actual Box base-center pivot=[-708.238,98.5401,462.268]; expected base-center pivot=[-708.238,98.5401,462.268]
+Expected world AABB min=[-710.305,96.4733,462.268] max=[-706.171,100.607,466.402]
+Actual world AABB min=[-710.305,96.4733,462.268] max=[-706.171,100.607,466.402]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 51
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-705.753,119.209,464.335] size=[0.836082,20.6688,4.13377]
+Expected geometric world center=[-705.753,119.209,464.335]; actual geometric world center=[-705.753,119.209,464.335]; center delta=[0,0,0]
+Actual Box base-center pivot=[-705.753,119.209,462.268]; expected base-center pivot=[-705.753,119.209,462.268]
+Expected world AABB min=[-706.171,108.875,462.268] max=[-705.335,129.543,466.402]
+Actual world AABB min=[-706.171,108.875,462.268] max=[-705.335,129.543,466.402]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 52
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-708.238,123.343,466.402] size=[4.13377,12.4013,8.26753]
+Expected geometric world center=[-708.238,123.343,466.402]; actual geometric world center=[-708.238,123.343,466.402]; center delta=[0,-7.62939e-06,0]
+Actual Box base-center pivot=[-708.238,123.343,462.268]; expected base-center pivot=[-708.238,123.343,462.268]
+Expected world AABB min=[-710.305,117.142,462.268] max=[-706.171,129.543,470.536]
+Actual world AABB min=[-710.305,117.142,462.268] max=[-706.171,129.543,470.536]
+AABB min delta=[0,0,0] max delta=[0,0,3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 53
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-708.238,115.075,468.469] size=[4.13377,4.13377,4.13377]
+Expected geometric world center=[-708.238,115.075,468.469]; actual geometric world center=[-708.238,115.075,468.469]; center delta=[0,0,-3.05176e-05]
+Actual Box base-center pivot=[-708.238,115.075,466.402]; expected base-center pivot=[-708.238,115.075,466.402]
+Expected world AABB min=[-710.305,113.008,466.402] max=[-706.171,117.142,470.536]
+Actual world AABB min=[-710.305,113.008,466.402] max=[-706.171,117.142,470.536]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 54
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-705.753,129.543,468.469] size=[0.836082,8.26753,4.13377]
+Expected geometric world center=[-705.753,129.543,468.469]; actual geometric world center=[-705.753,129.543,468.469]; center delta=[0,0,-3.05176e-05]
+Actual Box base-center pivot=[-705.753,129.543,466.402]; expected base-center pivot=[-705.753,129.543,466.402]
+Expected world AABB min=[-706.171,125.41,466.402] max=[-705.335,133.677,470.536]
+Actual world AABB min=[-706.171,125.41,466.402] max=[-705.335,133.677,470.536]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 55
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-708.238,131.61,469.135] size=[4.13377,4.13377,5.46596]
+Expected geometric world center=[-708.238,131.61,469.135]; actual geometric world center=[-708.238,131.61,469.135]; center delta=[0,0,0]
+Actual Box base-center pivot=[-708.238,131.61,466.402]; expected base-center pivot=[-708.238,131.61,466.402]
+Expected world AABB min=[-710.305,129.543,466.402] max=[-706.171,133.677,471.868]
+Actual world AABB min=[-710.305,129.543,466.402] max=[-706.171,133.677,471.868]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 56
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-708.238,127.477,471.202] size=[4.13377,4.13377,1.33219]
+Expected geometric world center=[-708.238,127.477,471.202]; actual geometric world center=[-708.238,127.477,471.202]; center delta=[0,0,-3.05176e-05]
+Actual Box base-center pivot=[-708.238,127.477,470.536]; expected base-center pivot=[-708.238,127.477,470.536]
+Expected world AABB min=[-710.305,125.41,470.536] max=[-706.171,129.543,471.868]
+Actual world AABB min=[-710.305,125.41,470.536] max=[-706.171,129.543,471.868]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 57
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-708.195,68.3661,471.2] size=[4.19115,134.117,6.77426]
+Expected geometric world center=[-708.195,68.3661,471.2]; actual geometric world center=[-708.195,68.3661,471.2]; center delta=[0,0,0]
+Actual Box base-center pivot=[-708.195,68.3661,467.813]; expected base-center pivot=[-708.195,68.3661,467.813]
+Expected world AABB min=[-710.291,1.30757,467.813] max=[-706.099,135.425,474.587]
+Actual world AABB min=[-710.291,1.30757,467.813] max=[-706.099,135.425,474.587]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 58
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-705.333,68.3661,473.296] size=[1.53193,134.117,2.58311]
+Expected geometric world center=[-705.333,68.3661,473.296]; actual geometric world center=[-705.333,68.3661,473.296]; center delta=[0,0,-3.05176e-05]
+Actual Box base-center pivot=[-705.333,68.3661,472.004]; expected base-center pivot=[-705.333,68.3661,472.004]
+Expected world AABB min=[-706.099,1.30757,472.004] max=[-704.568,135.425,474.587]
+Actual world AABB min=[-706.099,1.30757,472.004] max=[-704.568,135.425,474.587]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 59
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-685.837,-15.1067,249.566] size=[18.4913,45.6691,499.132]
+Expected geometric world center=[-685.837,-15.1067,249.566]; actual geometric world center=[-685.837,-15.1067,249.566]; center delta=[0,9.53674e-07,0]
+Actual Box base-center pivot=[-685.837,-15.1067,0.000183105]; expected base-center pivot=[-685.837,-15.1067,0.000183105]
+Expected world AABB min=[-695.082,-37.9412,0.000183105] max=[-676.591,7.72789,499.132]
+Actual world AABB min=[-695.082,-37.9412,0.000183105] max=[-676.591,7.72789,499.132]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 60
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-574.889,-15.1067,249.566] size=[18.4913,45.6691,499.132]
+Expected geometric world center=[-574.889,-15.1067,249.566]; actual geometric world center=[-574.889,-15.1067,249.566]; center delta=[0,9.53674e-07,0]
+Actual Box base-center pivot=[-574.889,-15.1067,0.000183105]; expected base-center pivot=[-574.889,-15.1067,0.000183105]
+Expected world AABB min=[-584.135,-37.9412,0.000183105] max=[-565.643,7.72789,499.132]
+Actual world AABB min=[-584.135,-37.9412,0.000183105] max=[-565.643,7.72789,499.132]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 61
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-454.696,-15.1067,249.566] size=[36.9826,45.6691,499.132]
+Expected geometric world center=[-454.696,-15.1067,249.566]; actual geometric world center=[-454.696,-15.1067,249.566]; center delta=[0,9.53674e-07,0]
+Actual Box base-center pivot=[-454.696,-15.1067,0.000183105]; expected base-center pivot=[-454.696,-15.1067,0.000183105]
+Expected world AABB min=[-473.187,-37.9412,0.000183105] max=[-436.204,7.72789,499.132]
+Actual world AABB min=[-473.187,-37.9412,0.000183105] max=[-436.204,7.72789,499.132]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 62
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-168.081,-15.1067,249.566] size=[18.4913,45.6691,499.132]
+Expected geometric world center=[-168.081,-15.1067,249.566]; actual geometric world center=[-168.081,-15.1067,249.566]; center delta=[0,9.53674e-07,0]
+Actual Box base-center pivot=[-168.081,-15.1067,0.000183105]; expected base-center pivot=[-168.081,-15.1067,0.000183105]
+Expected world AABB min=[-177.327,-37.9412,0.000183105] max=[-158.835,7.72789,499.132]
+Actual world AABB min=[-177.327,-37.9412,0.000183105] max=[-158.835,7.72789,499.132]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 63
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-112.607,-15.1067,249.566] size=[18.4913,45.6691,499.132]
+Expected geometric world center=[-112.607,-15.1067,249.566]; actual geometric world center=[-112.607,-15.1067,249.566]; center delta=[0,9.53674e-07,0]
+Actual Box base-center pivot=[-112.607,-15.1067,0.000183105]; expected base-center pivot=[-112.607,-15.1067,0.000183105]
+Expected world AABB min=[-121.853,-37.9412,0.000183105] max=[-103.361,7.72789,499.132]
+Actual world AABB min=[-121.853,-37.9412,0.000183105] max=[-103.361,7.72789,499.132]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 64
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-306.766,-15.1067,369.826] size=[258.878,45.6691,36.9826]
+Expected geometric world center=[-306.766,-15.1067,369.826]; actual geometric world center=[-306.766,-15.1067,369.826]; center delta=[0,9.53674e-07,0]
+Actual Box base-center pivot=[-306.766,-15.1067,351.335]; expected base-center pivot=[-306.766,-15.1067,351.335]
+Expected world AABB min=[-436.204,-37.9412,351.335] max=[-177.327,7.72789,388.317]
+Actual world AABB min=[-436.204,-37.9412,351.335] max=[-177.327,7.72789,388.317]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 65
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-630.363,-15.1067,480.707] size=[92.4564,45.6691,36.8499]
+Expected geometric world center=[-630.363,-15.1067,480.707]; actual geometric world center=[-630.363,-15.1067,480.707]; center delta=[0,9.53674e-07,0]
+Actual Box base-center pivot=[-630.363,-15.1067,462.282]; expected base-center pivot=[-630.363,-15.1067,462.282]
+Expected world AABB min=[-676.591,-37.9412,462.282] max=[-584.135,7.72789,499.132]
+Actual world AABB min=[-676.591,-37.9412,462.282] max=[-584.135,7.72789,499.132]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 66
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-519.415,-15.1067,480.707] size=[92.4564,45.6691,36.8499]
+Expected geometric world center=[-519.415,-15.1067,480.707]; actual geometric world center=[-519.415,-15.1067,480.707]; center delta=[0,9.53674e-07,0]
+Actual Box base-center pivot=[-519.415,-15.1067,462.282]; expected base-center pivot=[-519.415,-15.1067,462.282]
+Expected world AABB min=[-565.643,-37.9412,462.282] max=[-473.187,7.72789,499.132]
+Actual world AABB min=[-565.643,-37.9412,462.282] max=[-473.187,7.72789,499.132]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 67
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-306.766,-15.1067,480.707] size=[258.878,45.6691,36.8499]
+Expected geometric world center=[-306.766,-15.1067,480.707]; actual geometric world center=[-306.766,-15.1067,480.707]; center delta=[0,9.53674e-07,0]
+Actual Box base-center pivot=[-306.766,-15.1067,462.282]; expected base-center pivot=[-306.766,-15.1067,462.282]
+Expected world AABB min=[-436.204,-37.9412,462.282] max=[-177.327,7.72789,499.132]
+Actual world AABB min=[-436.204,-37.9412,462.282] max=[-177.327,7.72789,499.132]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 68
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-140.344,-15.1067,480.707] size=[36.9826,45.6691,36.8499]
+Expected geometric world center=[-140.344,-15.1067,480.707]; actual geometric world center=[-140.344,-15.1067,480.707]; center delta=[0,9.53674e-07,0]
+Actual Box base-center pivot=[-140.344,-15.1067,462.282]; expected base-center pivot=[-140.344,-15.1067,462.282]
+Expected world AABB min=[-158.835,-37.9412,462.282] max=[-121.853,7.72789,499.132]
+Actual world AABB min=[-158.835,-37.9412,462.282] max=[-121.853,7.72789,499.132]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 69
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-632.071,-18.2542,7.40854] size=[105.952,15.0004,14.8166]
+Expected geometric world center=[-632.071,-18.2542,7.40854]; actual geometric world center=[-632.071,-18.2542,7.40854]; center delta=[0,0,0]
+Actual Box base-center pivot=[-632.071,-18.2542,0.000228882]; expected base-center pivot=[-632.071,-18.2542,0.000228882]
+Expected world AABB min=[-685.047,-25.7544,0.000228882] max=[-579.094,-10.754,14.8168]
+Actual world AABB min=[-685.047,-25.7544,0.000228882] max=[-579.094,-10.754,14.8168]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 70
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-677.639,-18.2542,244.474] size=[14.8166,15.0004,459.315]
+Expected geometric world center=[-677.639,-18.2542,244.474]; actual geometric world center=[-677.639,-18.2542,244.474]; center delta=[0,0,0]
+Actual Box base-center pivot=[-677.639,-18.2542,14.8169]; expected base-center pivot=[-677.639,-18.2542,14.8169]
+Expected world AABB min=[-685.047,-25.7544,14.8169] max=[-670.23,-10.754,474.132]
+Actual world AABB min=[-685.047,-25.7544,14.8169] max=[-670.23,-10.754,474.132]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 71
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-633.189,-18.2542,244.474] size=[14.8166,15.0004,459.315]
+Expected geometric world center=[-633.189,-18.2542,244.474]; actual geometric world center=[-633.189,-18.2542,244.474]; center delta=[0,0,0]
+Actual Box base-center pivot=[-633.189,-18.2542,14.8169]; expected base-center pivot=[-633.189,-18.2542,14.8169]
+Expected world AABB min=[-640.597,-25.7544,14.8169] max=[-625.78,-10.754,474.132]
+Actual world AABB min=[-640.597,-25.7544,14.8169] max=[-625.78,-10.754,474.132]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 72
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-587.621,-18.2542,244.474] size=[17.0527,15.0004,459.315]
+Expected geometric world center=[-587.621,-18.2542,244.474]; actual geometric world center=[-587.621,-18.2542,244.474]; center delta=[0,0,0]
+Actual Box base-center pivot=[-587.621,-18.2542,14.8169]; expected base-center pivot=[-587.621,-18.2542,14.8169]
+Expected world AABB min=[-596.147,-25.7544,14.8169] max=[-579.094,-10.754,474.132]
+Actual world AABB min=[-596.147,-25.7544,14.8169] max=[-579.094,-10.754,474.132]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 73
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-655.414,-18.2542,125.942] size=[29.6332,15.0004,14.8166]
+Expected geometric world center=[-655.414,-18.2542,125.942]; actual geometric world center=[-655.414,-18.2542,125.942]; center delta=[0,0,0]
+Actual Box base-center pivot=[-655.414,-18.2542,118.533]; expected base-center pivot=[-655.414,-18.2542,118.533]
+Expected world AABB min=[-670.23,-25.7544,118.533] max=[-640.597,-10.754,133.35]
+Actual world AABB min=[-670.23,-25.7544,118.533] max=[-640.597,-10.754,133.35]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 74
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-610.964,-18.2542,125.942] size=[29.6332,15.0004,14.8166]
+Expected geometric world center=[-610.964,-18.2542,125.942]; actual geometric world center=[-610.964,-18.2542,125.942]; center delta=[0,0,0]
+Actual Box base-center pivot=[-610.964,-18.2542,118.533]; expected base-center pivot=[-610.964,-18.2542,118.533]
+Expected world AABB min=[-625.78,-25.7544,118.533] max=[-596.147,-10.754,133.35]
+Actual world AABB min=[-625.78,-25.7544,118.533] max=[-596.147,-10.754,133.35]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 75
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-655.414,-18.2542,177.8] size=[29.6332,15.0004,29.6332]
+Expected geometric world center=[-655.414,-18.2542,177.8]; actual geometric world center=[-655.414,-18.2542,177.8]; center delta=[0,0,0]
+Actual Box base-center pivot=[-655.414,-18.2542,162.983]; expected base-center pivot=[-655.414,-18.2542,162.983]
+Expected world AABB min=[-670.23,-25.7544,162.983] max=[-640.597,-10.754,192.616]
+Actual world AABB min=[-670.23,-25.7544,162.983] max=[-640.597,-10.754,192.616]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 76
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-610.964,-18.2542,177.8] size=[29.6332,15.0004,29.6332]
+Expected geometric world center=[-610.964,-18.2542,177.8]; actual geometric world center=[-610.964,-18.2542,177.8]; center delta=[0,0,0]
+Actual Box base-center pivot=[-610.964,-18.2542,162.983]; expected base-center pivot=[-610.964,-18.2542,162.983]
+Expected world AABB min=[-625.78,-25.7544,162.983] max=[-596.147,-10.754,192.616]
+Actual world AABB min=[-625.78,-25.7544,162.983] max=[-596.147,-10.754,192.616]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 77
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-655.414,-18.2542,237.066] size=[29.6332,15.0004,29.6332]
+Expected geometric world center=[-655.414,-18.2542,237.066]; actual geometric world center=[-655.414,-18.2542,237.066]; center delta=[0,0,0]
+Actual Box base-center pivot=[-655.414,-18.2542,222.25]; expected base-center pivot=[-655.414,-18.2542,222.25]
+Expected world AABB min=[-670.23,-25.7544,222.25] max=[-640.597,-10.754,251.883]
+Actual world AABB min=[-670.23,-25.7544,222.25] max=[-640.597,-10.754,251.883]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 78
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-610.964,-18.2542,237.066] size=[29.6332,15.0004,29.6332]
+Expected geometric world center=[-610.964,-18.2542,237.066]; actual geometric world center=[-610.964,-18.2542,237.066]; center delta=[0,0,0]
+Actual Box base-center pivot=[-610.964,-18.2542,222.25]; expected base-center pivot=[-610.964,-18.2542,222.25]
+Expected world AABB min=[-625.78,-25.7544,222.25] max=[-596.147,-10.754,251.883]
+Actual world AABB min=[-625.78,-25.7544,222.25] max=[-596.147,-10.754,251.883]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 79
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-655.414,-18.2542,288.924] size=[29.6332,15.0004,14.8166]
+Expected geometric world center=[-655.414,-18.2542,288.924]; actual geometric world center=[-655.414,-18.2542,288.924]; center delta=[0,0,0]
+Actual Box base-center pivot=[-655.414,-18.2542,281.516]; expected base-center pivot=[-655.414,-18.2542,281.516]
+Expected world AABB min=[-670.23,-25.7544,281.516] max=[-640.597,-10.754,296.333]
+Actual world AABB min=[-670.23,-25.7544,281.516] max=[-640.597,-10.754,296.333]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 80
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-610.964,-18.2542,288.924] size=[29.6332,15.0004,14.8166]
+Expected geometric world center=[-610.964,-18.2542,288.924]; actual geometric world center=[-610.964,-18.2542,288.924]; center delta=[0,0,0]
+Actual Box base-center pivot=[-610.964,-18.2542,281.516]; expected base-center pivot=[-610.964,-18.2542,281.516]
+Expected world AABB min=[-625.78,-25.7544,281.516] max=[-596.147,-10.754,296.333]
+Actual world AABB min=[-625.78,-25.7544,281.516] max=[-596.147,-10.754,296.333]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 81
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-655.414,-18.2542,348.191] size=[29.6332,15.0004,14.8166]
+Expected geometric world center=[-655.414,-18.2542,348.191]; actual geometric world center=[-655.414,-18.2542,348.191]; center delta=[0,0,0]
+Actual Box base-center pivot=[-655.414,-18.2542,340.782]; expected base-center pivot=[-655.414,-18.2542,340.782]
+Expected world AABB min=[-670.23,-25.7544,340.782] max=[-640.597,-10.754,355.599]
+Actual world AABB min=[-670.23,-25.7544,340.782] max=[-640.597,-10.754,355.599]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 82
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-610.964,-18.2542,348.191] size=[29.6332,15.0004,14.8166]
+Expected geometric world center=[-610.964,-18.2542,348.191]; actual geometric world center=[-610.964,-18.2542,348.191]; center delta=[0,0,0]
+Actual Box base-center pivot=[-610.964,-18.2542,340.782]; expected base-center pivot=[-610.964,-18.2542,340.782]
+Expected world AABB min=[-625.78,-25.7544,340.782] max=[-596.147,-10.754,355.599]
+Actual world AABB min=[-625.78,-25.7544,340.782] max=[-596.147,-10.754,355.599]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 83
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-655.414,-18.2542,407.457] size=[29.6332,15.0004,14.8166]
+Expected geometric world center=[-655.414,-18.2542,407.457]; actual geometric world center=[-655.414,-18.2542,407.457]; center delta=[0,0,0]
+Actual Box base-center pivot=[-655.414,-18.2542,400.049]; expected base-center pivot=[-655.414,-18.2542,400.049]
+Expected world AABB min=[-670.23,-25.7544,400.049] max=[-640.597,-10.754,414.866]
+Actual world AABB min=[-670.23,-25.7544,400.049] max=[-640.597,-10.754,414.866]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 84
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-610.964,-18.2542,407.457] size=[29.6332,15.0004,14.8166]
+Expected geometric world center=[-610.964,-18.2542,407.457]; actual geometric world center=[-610.964,-18.2542,407.457]; center delta=[0,0,0]
+Actual Box base-center pivot=[-610.964,-18.2542,400.049]; expected base-center pivot=[-610.964,-18.2542,400.049]
+Expected world AABB min=[-625.78,-25.7544,400.049] max=[-596.147,-10.754,414.866]
+Actual world AABB min=[-625.78,-25.7544,400.049] max=[-596.147,-10.754,414.866]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 85
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-655.414,-18.2542,466.724] size=[29.6332,15.0004,14.8166]
+Expected geometric world center=[-655.414,-18.2542,466.724]; actual geometric world center=[-655.414,-18.2542,466.724]; center delta=[0,0,0]
+Actual Box base-center pivot=[-655.414,-18.2542,459.315]; expected base-center pivot=[-655.414,-18.2542,459.315]
+Expected world AABB min=[-670.23,-25.7544,459.315] max=[-640.597,-10.754,474.132]
+Actual world AABB min=[-670.23,-25.7544,459.315] max=[-640.597,-10.754,474.132]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 86
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-610.964,-18.2542,466.724] size=[29.6332,15.0004,14.8166]
+Expected geometric world center=[-610.964,-18.2542,466.724]; actual geometric world center=[-610.964,-18.2542,466.724]; center delta=[0,0,0]
+Actual Box base-center pivot=[-610.964,-18.2542,459.315]; expected base-center pivot=[-610.964,-18.2542,459.315]
+Expected world AABB min=[-625.78,-25.7544,459.315] max=[-596.147,-10.754,474.132]
+Actual world AABB min=[-625.78,-25.7544,459.315] max=[-596.147,-10.754,474.132]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 87
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-678.847,-14.5193,725.14] size=[8.38763,20,203.025]
+Expected geometric world center=[-678.847,-14.5193,725.14]; actual geometric world center=[-678.847,-14.5193,725.14]; center delta=[0,0,0]
+Actual Box base-center pivot=[-678.847,-14.5193,623.627]; expected base-center pivot=[-678.847,-14.5193,623.627]
+Expected world AABB min=[-683.041,-24.5193,623.627] max=[-674.653,-4.51933,826.652]
+Actual world AABB min=[-683.041,-24.5193,623.627] max=[-674.653,-4.51933,826.652]
+AABB min delta=[0,0,0] max delta=[0,0,-6.10352e-05]
+
+[WORLD-SPACE BOX CHECK] Box 88
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-655.746,-18.2541,63.7199] size=[43.6012,8.52369,112.439]
+Expected geometric world center=[-655.746,-18.2541,63.7199]; actual geometric world center=[-655.746,-18.2541,63.7199]; center delta=[0,0,0]
+Actual Box base-center pivot=[-655.746,-18.2541,7.50024]; expected base-center pivot=[-655.746,-18.2541,7.50024]
+Expected world AABB min=[-677.547,-22.516,7.50024] max=[-633.946,-13.9923,119.94]
+Actual world AABB min=[-677.547,-22.516,7.50024] max=[-633.946,-13.9923,119.94]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 89
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-393.196,-14.5192,632.423] size=[562.915,20.0002,17.5911]
+Expected geometric world center=[-393.196,-14.5192,632.423]; actual geometric world center=[-393.196,-14.5192,632.423]; center delta=[0,0,0]
+Actual Box base-center pivot=[-393.196,-14.5192,623.627]; expected base-center pivot=[-393.196,-14.5192,623.627]
+Expected world AABB min=[-674.653,-24.5193,623.627] max=[-111.739,-4.51911,641.218]
+Actual world AABB min=[-674.653,-24.5193,623.627] max=[-111.739,-4.51911,641.218]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 90
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-120.534,-14.5192,733.935] size=[17.5911,20.0002,185.434]
+Expected geometric world center=[-120.534,-14.5192,733.935]; actual geometric world center=[-120.534,-14.5192,733.935]; center delta=[0,0,0]
+Actual Box base-center pivot=[-120.534,-14.5192,641.218]; expected base-center pivot=[-120.534,-14.5192,641.218]
+Expected world AABB min=[-129.33,-24.5193,641.218] max=[-111.739,-4.51911,826.653]
+Actual world AABB min=[-129.33,-24.5193,641.218] max=[-111.739,-4.51911,826.653]
+AABB min delta=[0,0,0] max delta=[0,0,6.10352e-05]
+
+[WORLD-SPACE BOX CHECK] Box 91
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-397.39,-14.5192,821.652] size=[554.527,20.0002,10.0005]
+Expected geometric world center=[-397.39,-14.5192,821.652]; actual geometric world center=[-397.39,-14.5192,821.652]; center delta=[0,0,0]
+Actual Box base-center pivot=[-397.39,-14.5192,816.652]; expected base-center pivot=[-397.39,-14.5192,816.652]
+Expected world AABB min=[-674.653,-24.5193,816.652] max=[-120.126,-4.51911,826.653]
+Actual world AABB min=[-674.653,-24.5193,816.652] max=[-120.126,-4.51911,826.653]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 92
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-397.39,-14.5191,725.14] size=[554.527,14.9338,8.35455]
+Expected geometric world center=[-397.39,-14.5191,725.14]; actual geometric world center=[-397.39,-14.5191,725.14]; center delta=[0,0,0]
+Actual Box base-center pivot=[-397.39,-14.5191,720.963]; expected base-center pivot=[-397.39,-14.5191,720.963]
+Expected world AABB min=[-674.653,-21.986,720.963] max=[-120.126,-7.05219,729.317]
+Actual world AABB min=[-674.653,-21.986,720.963] max=[-120.126,-7.05219,729.317]
+AABB min delta=[0,0,0] max delta=[0,0,6.10352e-05]
+
+[WORLD-SPACE BOX CHECK] Box 93
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-608.395,-18.2541,63.7199] size=[43.6012,8.52363,112.439]
+Expected geometric world center=[-608.395,-18.2541,63.7199]; actual geometric world center=[-608.395,-18.2541,63.7199]; center delta=[0,0,0]
+Actual Box base-center pivot=[-608.395,-18.2541,7.50031]; expected base-center pivot=[-608.395,-18.2541,7.50031]
+Expected world AABB min=[-630.196,-22.5159,7.50031] max=[-586.594,-13.9923,119.94]
+Actual world AABB min=[-630.196,-22.5159,7.50031] max=[-586.594,-13.9923,119.94]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 94
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-516.154,-18.2541,7.40854] size=[105.952,15.0003,14.8166]
+Expected geometric world center=[-516.154,-18.2541,7.40854]; actual geometric world center=[-516.154,-18.2541,7.40854]; center delta=[0,0,0]
+Actual Box base-center pivot=[-516.154,-18.2541,0.000228882]; expected base-center pivot=[-516.154,-18.2541,0.000228882]
+Expected world AABB min=[-569.13,-25.7542,0.000228882] max=[-463.178,-10.754,14.8168]
+Actual world AABB min=[-569.13,-25.7542,0.000228882] max=[-463.178,-10.754,14.8168]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 95
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-561.722,-18.2541,244.474] size=[14.8166,15.0003,459.315]
+Expected geometric world center=[-561.722,-18.2541,244.474]; actual geometric world center=[-561.722,-18.2541,244.474]; center delta=[0,0,0]
+Actual Box base-center pivot=[-561.722,-18.2541,14.8169]; expected base-center pivot=[-561.722,-18.2541,14.8169]
+Expected world AABB min=[-569.13,-25.7542,14.8169] max=[-554.313,-10.754,474.132]
+Actual world AABB min=[-569.13,-25.7542,14.8169] max=[-554.313,-10.754,474.132]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 96
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-517.272,-18.2541,244.474] size=[14.8166,15.0003,459.315]
+Expected geometric world center=[-517.272,-18.2541,244.474]; actual geometric world center=[-517.272,-18.2541,244.474]; center delta=[0,0,0]
+Actual Box base-center pivot=[-517.272,-18.2541,14.8169]; expected base-center pivot=[-517.272,-18.2541,14.8169]
+Expected world AABB min=[-524.68,-25.7542,14.8169] max=[-509.864,-10.754,474.132]
+Actual world AABB min=[-524.68,-25.7542,14.8169] max=[-509.864,-10.754,474.132]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 97
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-471.704,-18.2541,244.474] size=[17.0526,15.0003,459.315]
+Expected geometric world center=[-471.704,-18.2541,244.474]; actual geometric world center=[-471.704,-18.2541,244.474]; center delta=[0,0,0]
+Actual Box base-center pivot=[-471.704,-18.2541,14.8169]; expected base-center pivot=[-471.704,-18.2541,14.8169]
+Expected world AABB min=[-480.23,-25.7542,14.8169] max=[-463.178,-10.754,474.132]
+Actual world AABB min=[-480.23,-25.7542,14.8169] max=[-463.178,-10.754,474.132]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 98
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-539.497,-18.2541,125.942] size=[29.6332,15.0003,14.8166]
+Expected geometric world center=[-539.497,-18.2541,125.942]; actual geometric world center=[-539.497,-18.2541,125.942]; center delta=[0,0,0]
+Actual Box base-center pivot=[-539.497,-18.2541,118.533]; expected base-center pivot=[-539.497,-18.2541,118.533]
+Expected world AABB min=[-554.313,-25.7542,118.533] max=[-524.68,-10.754,133.35]
+Actual world AABB min=[-554.313,-25.7542,118.533] max=[-524.68,-10.754,133.35]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 99
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-495.047,-18.2541,125.942] size=[29.6332,15.0003,14.8166]
+Expected geometric world center=[-495.047,-18.2541,125.942]; actual geometric world center=[-495.047,-18.2541,125.942]; center delta=[0,0,0]
+Actual Box base-center pivot=[-495.047,-18.2541,118.533]; expected base-center pivot=[-495.047,-18.2541,118.533]
+Expected world AABB min=[-509.864,-25.7542,118.533] max=[-480.23,-10.754,133.35]
+Actual world AABB min=[-509.864,-25.7542,118.533] max=[-480.23,-10.754,133.35]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 100
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-539.497,-18.2541,177.8] size=[29.6332,15.0003,29.6332]
+Expected geometric world center=[-539.497,-18.2541,177.8]; actual geometric world center=[-539.497,-18.2541,177.8]; center delta=[0,0,0]
+Actual Box base-center pivot=[-539.497,-18.2541,162.983]; expected base-center pivot=[-539.497,-18.2541,162.983]
+Expected world AABB min=[-554.313,-25.7542,162.983] max=[-524.68,-10.754,192.616]
+Actual world AABB min=[-554.313,-25.7542,162.983] max=[-524.68,-10.754,192.616]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 101
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-495.047,-18.2541,177.8] size=[29.6332,15.0003,29.6332]
+Expected geometric world center=[-495.047,-18.2541,177.8]; actual geometric world center=[-495.047,-18.2541,177.8]; center delta=[0,0,0]
+Actual Box base-center pivot=[-495.047,-18.2541,162.983]; expected base-center pivot=[-495.047,-18.2541,162.983]
+Expected world AABB min=[-509.864,-25.7542,162.983] max=[-480.23,-10.754,192.616]
+Actual world AABB min=[-509.864,-25.7542,162.983] max=[-480.23,-10.754,192.616]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 102
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-539.497,-18.2541,237.066] size=[29.6332,15.0003,29.6332]
+Expected geometric world center=[-539.497,-18.2541,237.066]; actual geometric world center=[-539.497,-18.2541,237.066]; center delta=[0,0,0]
+Actual Box base-center pivot=[-539.497,-18.2541,222.25]; expected base-center pivot=[-539.497,-18.2541,222.25]
+Expected world AABB min=[-554.313,-25.7542,222.25] max=[-524.68,-10.754,251.883]
+Actual world AABB min=[-554.313,-25.7542,222.25] max=[-524.68,-10.754,251.883]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 103
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-495.047,-18.2541,237.066] size=[29.6332,15.0003,29.6332]
+Expected geometric world center=[-495.047,-18.2541,237.066]; actual geometric world center=[-495.047,-18.2541,237.066]; center delta=[0,0,0]
+Actual Box base-center pivot=[-495.047,-18.2541,222.25]; expected base-center pivot=[-495.047,-18.2541,222.25]
+Expected world AABB min=[-509.864,-25.7542,222.25] max=[-480.23,-10.754,251.883]
+Actual world AABB min=[-509.864,-25.7542,222.25] max=[-480.23,-10.754,251.883]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 104
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-539.497,-18.2541,288.924] size=[29.6332,15.0003,14.8166]
+Expected geometric world center=[-539.497,-18.2541,288.924]; actual geometric world center=[-539.497,-18.2541,288.924]; center delta=[0,0,0]
+Actual Box base-center pivot=[-539.497,-18.2541,281.516]; expected base-center pivot=[-539.497,-18.2541,281.516]
+Expected world AABB min=[-554.313,-25.7542,281.516] max=[-524.68,-10.754,296.333]
+Actual world AABB min=[-554.313,-25.7542,281.516] max=[-524.68,-10.754,296.333]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 105
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-495.047,-18.2541,288.924] size=[29.6332,15.0003,14.8166]
+Expected geometric world center=[-495.047,-18.2541,288.924]; actual geometric world center=[-495.047,-18.2541,288.924]; center delta=[0,0,0]
+Actual Box base-center pivot=[-495.047,-18.2541,281.516]; expected base-center pivot=[-495.047,-18.2541,281.516]
+Expected world AABB min=[-509.864,-25.7542,281.516] max=[-480.23,-10.754,296.333]
+Actual world AABB min=[-509.864,-25.7542,281.516] max=[-480.23,-10.754,296.333]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 106
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-539.497,-18.2541,348.191] size=[29.6332,15.0003,14.8166]
+Expected geometric world center=[-539.497,-18.2541,348.191]; actual geometric world center=[-539.497,-18.2541,348.191]; center delta=[0,0,0]
+Actual Box base-center pivot=[-539.497,-18.2541,340.782]; expected base-center pivot=[-539.497,-18.2541,340.782]
+Expected world AABB min=[-554.313,-25.7542,340.782] max=[-524.68,-10.754,355.599]
+Actual world AABB min=[-554.313,-25.7542,340.782] max=[-524.68,-10.754,355.599]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 107
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-495.047,-18.2541,348.191] size=[29.6332,15.0003,14.8166]
+Expected geometric world center=[-495.047,-18.2541,348.191]; actual geometric world center=[-495.047,-18.2541,348.191]; center delta=[0,0,0]
+Actual Box base-center pivot=[-495.047,-18.2541,340.782]; expected base-center pivot=[-495.047,-18.2541,340.782]
+Expected world AABB min=[-509.864,-25.7542,340.782] max=[-480.23,-10.754,355.599]
+Actual world AABB min=[-509.864,-25.7542,340.782] max=[-480.23,-10.754,355.599]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 108
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-539.497,-18.2541,407.457] size=[29.6332,15.0003,14.8166]
+Expected geometric world center=[-539.497,-18.2541,407.457]; actual geometric world center=[-539.497,-18.2541,407.457]; center delta=[0,0,0]
+Actual Box base-center pivot=[-539.497,-18.2541,400.049]; expected base-center pivot=[-539.497,-18.2541,400.049]
+Expected world AABB min=[-554.313,-25.7542,400.049] max=[-524.68,-10.754,414.866]
+Actual world AABB min=[-554.313,-25.7542,400.049] max=[-524.68,-10.754,414.866]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 109
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-495.047,-18.2541,407.457] size=[29.6332,15.0003,14.8166]
+Expected geometric world center=[-495.047,-18.2541,407.457]; actual geometric world center=[-495.047,-18.2541,407.457]; center delta=[0,0,0]
+Actual Box base-center pivot=[-495.047,-18.2541,400.049]; expected base-center pivot=[-495.047,-18.2541,400.049]
+Expected world AABB min=[-509.864,-25.7542,400.049] max=[-480.23,-10.754,414.866]
+Actual world AABB min=[-509.864,-25.7542,400.049] max=[-480.23,-10.754,414.866]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 110
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-539.497,-18.2541,466.724] size=[29.6332,15.0003,14.8166]
+Expected geometric world center=[-539.497,-18.2541,466.724]; actual geometric world center=[-539.497,-18.2541,466.724]; center delta=[0,0,0]
+Actual Box base-center pivot=[-539.497,-18.2541,459.315]; expected base-center pivot=[-539.497,-18.2541,459.315]
+Expected world AABB min=[-554.313,-25.7542,459.315] max=[-524.68,-10.754,474.132]
+Actual world AABB min=[-554.313,-25.7542,459.315] max=[-524.68,-10.754,474.132]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 111
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-495.047,-18.2541,466.724] size=[29.6332,15.0003,14.8166]
+Expected geometric world center=[-495.047,-18.2541,466.724]; actual geometric world center=[-495.047,-18.2541,466.724]; center delta=[0,0,0]
+Actual Box base-center pivot=[-495.047,-18.2541,459.315]; expected base-center pivot=[-495.047,-18.2541,459.315]
+Expected world AABB min=[-509.864,-25.7542,459.315] max=[-480.23,-10.754,474.132]
+Actual world AABB min=[-509.864,-25.7542,459.315] max=[-480.23,-10.754,474.132]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 112
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-563.748,-14.5193,725.14] size=[9.52075,20,183.025]
+Expected geometric world center=[-563.748,-14.5193,725.14]; actual geometric world center=[-563.748,-14.5193,725.14]; center delta=[0,0,0]
+Actual Box base-center pivot=[-563.748,-14.5193,633.627]; expected base-center pivot=[-563.748,-14.5193,633.627]
+Expected world AABB min=[-568.508,-24.5193,633.627] max=[-558.988,-4.51934,816.652]
+Actual world AABB min=[-568.508,-24.5193,633.627] max=[-558.988,-4.51934,816.652]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 113
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-539.83,-18.2541,63.7199] size=[43.6012,8.52363,112.439]
+Expected geometric world center=[-539.83,-18.2541,63.7199]; actual geometric world center=[-539.83,-18.2541,63.7199]; center delta=[0,0,0]
+Actual Box base-center pivot=[-539.83,-18.2541,7.50031]; expected base-center pivot=[-539.83,-18.2541,7.50031]
+Expected world AABB min=[-561.63,-22.5159,7.50031] max=[-518.029,-13.9923,119.94]
+Actual world AABB min=[-561.63,-22.5159,7.50031] max=[-518.029,-13.9923,119.94]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 114
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-492.478,-18.2541,63.7199] size=[43.6012,8.52362,112.439]
+Expected geometric world center=[-492.478,-18.2541,63.7199]; actual geometric world center=[-492.478,-18.2541,63.7199]; center delta=[0,0,0]
+Actual Box base-center pivot=[-492.478,-18.2541,7.50031]; expected base-center pivot=[-492.478,-18.2541,7.50031]
+Expected world AABB min=[-514.279,-22.5159,7.50031] max=[-470.678,-13.9923,119.94]
+Actual world AABB min=[-514.279,-22.5159,7.50031] max=[-470.678,-13.9923,119.94]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 115
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-452.843,-14.5193,725.14] size=[9.52075,20,183.025]
+Expected geometric world center=[-452.843,-14.5193,725.14]; actual geometric world center=[-452.843,-14.5193,725.14]; center delta=[0,0,0]
+Actual Box base-center pivot=[-452.843,-14.5193,633.627]; expected base-center pivot=[-452.843,-14.5193,633.627]
+Expected world AABB min=[-457.603,-24.5193,633.627] max=[-448.082,-4.51928,816.652]
+Actual world AABB min=[-457.603,-24.5193,633.627] max=[-448.082,-4.51928,816.652]
+AABB min delta=[0,0,0] max delta=[0,0,-6.10352e-05]
+
+[WORLD-SPACE BOX CHECK] Box 116
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-313.508,-17.178,424.813] size=[17.4588,16.2949,106.259]
+Expected geometric world center=[-313.508,-17.178,424.813]; actual geometric world center=[-313.508,-17.178,424.813]; center delta=[0,0,0]
+Actual Box base-center pivot=[-313.508,-17.178,371.684]; expected base-center pivot=[-313.508,-17.178,371.684]
+Expected world AABB min=[-322.237,-25.3255,371.684] max=[-304.778,-9.0306,477.943]
+Actual world AABB min=[-322.237,-25.3255,371.684] max=[-304.778,-9.0306,477.943]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 117
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-387.707,-17.178,454.613] size=[130.941,16.2949,26.1881]
+Expected geometric world center=[-387.707,-17.178,454.613]; actual geometric world center=[-387.707,-17.178,454.613]; center delta=[0,0,0]
+Actual Box base-center pivot=[-387.707,-17.178,441.519]; expected base-center pivot=[-387.707,-17.178,441.519]
+Expected world AABB min=[-453.178,-25.3255,441.519] max=[-322.237,-9.0306,467.707]
+Actual world AABB min=[-453.178,-25.3255,441.519] max=[-322.237,-9.0306,467.707]
+AABB min delta=[0,0,0] max delta=[0,0,3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 118
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-239.308,-17.178,454.613] size=[130.941,16.2949,26.1881]
+Expected geometric world center=[-239.308,-17.178,454.613]; actual geometric world center=[-239.308,-17.178,454.613]; center delta=[0,0,0]
+Actual Box base-center pivot=[-239.308,-17.178,441.519]; expected base-center pivot=[-239.308,-17.178,441.519]
+Expected world AABB min=[-304.778,-25.3255,441.519] max=[-173.838,-9.0306,467.707]
+Actual world AABB min=[-304.778,-25.3255,441.519] max=[-173.838,-9.0306,467.707]
+AABB min delta=[0,0,0] max delta=[0,0,3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 119
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-313.508,-16.3699,2.50027] size=[279.34,8.00011,5.00006]
+Expected geometric world center=[-313.508,-16.3699,2.50027]; actual geometric world center=[-313.508,-16.3699,2.50027]; center delta=[0,0,0]
+Actual Box base-center pivot=[-313.508,-16.3699,0.000244141]; expected base-center pivot=[-313.508,-16.3699,0.000244141]
+Expected world AABB min=[-453.178,-20.37,0.000244141] max=[-173.838,-12.3699,5.00031]
+Actual world AABB min=[-453.178,-20.37,0.000244141] max=[-173.838,-12.3699,5.00031]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 120
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-396.162,-20.3255,410.411] size=[4.99997,5,77.4552]
+Expected geometric world center=[-396.162,-20.3255,410.411]; actual geometric world center=[-396.162,-20.3255,410.411]; center delta=[0,0,0]
+Actual Box base-center pivot=[-396.162,-20.3255,371.684]; expected base-center pivot=[-396.162,-20.3255,371.684]
+Expected world AABB min=[-398.662,-22.8255,371.684] max=[-393.662,-17.8255,449.139]
+Actual world AABB min=[-398.662,-22.8255,371.684] max=[-393.662,-17.8255,449.139]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 121
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-382.044,-20.3255,410.411] size=[5.00003,5,77.4552]
+Expected geometric world center=[-382.044,-20.3255,410.411]; actual geometric world center=[-382.044,-20.3255,410.411]; center delta=[0,0,0]
+Actual Box base-center pivot=[-382.044,-20.3255,371.684]; expected base-center pivot=[-382.044,-20.3255,371.684]
+Expected world AABB min=[-384.544,-22.8255,371.684] max=[-379.544,-17.8255,449.139]
+Actual world AABB min=[-384.544,-22.8255,371.684] max=[-379.544,-17.8255,449.139]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 122
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-341.937,-14.5193,725.14] size=[9.52075,20,183.025]
+Expected geometric world center=[-341.937,-14.5193,725.14]; actual geometric world center=[-341.937,-14.5193,725.14]; center delta=[0,0,0]
+Actual Box base-center pivot=[-341.937,-14.5193,633.627]; expected base-center pivot=[-341.937,-14.5193,633.627]
+Expected world AABB min=[-346.698,-24.5193,633.627] max=[-337.177,-4.51929,816.652]
+Actual world AABB min=[-346.698,-24.5193,633.627] max=[-337.177,-4.51929,816.652]
+AABB min delta=[0,0,0] max delta=[0,0,-6.10352e-05]
+
+[WORLD-SPACE BOX CHECK] Box 123
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-244.971,-20.3254,410.411] size=[5,5,77.4553]
+Expected geometric world center=[-244.971,-20.3254,410.411]; actual geometric world center=[-244.971,-20.3254,410.411]; center delta=[0,0,0]
+Actual Box base-center pivot=[-244.971,-20.3254,371.684]; expected base-center pivot=[-244.971,-20.3254,371.684]
+Expected world AABB min=[-247.471,-22.8254,371.684] max=[-242.471,-17.8254,449.139]
+Actual world AABB min=[-247.471,-22.8254,371.684] max=[-242.471,-17.8254,449.139]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 124
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-231.032,-14.5193,725.14] size=[9.52075,20,183.025]
+Expected geometric world center=[-231.032,-14.5193,725.14]; actual geometric world center=[-231.032,-14.5193,725.14]; center delta=[0,0,0]
+Actual Box base-center pivot=[-231.032,-14.5193,633.627]; expected base-center pivot=[-231.032,-14.5193,633.627]
+Expected world AABB min=[-235.792,-24.5193,633.627] max=[-226.271,-4.51929,816.652]
+Actual world AABB min=[-235.792,-24.5193,633.627] max=[-226.271,-4.51929,816.652]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 125
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-230.854,-20.3254,410.411] size=[5,5,77.4553]
+Expected geometric world center=[-230.854,-20.3254,410.411]; actual geometric world center=[-230.854,-20.3254,410.411]; center delta=[0,0,0]
+Actual Box base-center pivot=[-230.854,-20.3254,371.684]; expected base-center pivot=[-230.854,-20.3254,371.684]
+Expected world AABB min=[-233.354,-22.8254,371.684] max=[-228.354,-17.8254,449.139]
+Actual world AABB min=[-233.354,-22.8254,371.684] max=[-228.354,-17.8254,449.139]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 126
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-138.6,-18.254,7.40854] size=[50.4763,15.0002,14.8166]
+Expected geometric world center=[-138.6,-18.254,7.40854]; actual geometric world center=[-138.6,-18.254,7.40854]; center delta=[0,0,0]
+Actual Box base-center pivot=[-138.6,-18.254,0.000229836]; expected base-center pivot=[-138.6,-18.254,0.000229836]
+Expected world AABB min=[-163.838,-25.7542,0.000229836] max=[-113.361,-10.7539,14.8168]
+Actual world AABB min=[-163.838,-25.7542,0.000229836] max=[-113.361,-10.7539,14.8168]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 127
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-156.429,-18.254,244.474] size=[14.8166,15.0002,459.315]
+Expected geometric world center=[-156.429,-18.254,244.474]; actual geometric world center=[-156.429,-18.254,244.474]; center delta=[0,0,0]
+Actual Box base-center pivot=[-156.429,-18.254,14.8169]; expected base-center pivot=[-156.429,-18.254,14.8169]
+Expected world AABB min=[-163.838,-25.7542,14.8169] max=[-149.021,-10.7539,474.132]
+Actual world AABB min=[-163.838,-25.7542,14.8169] max=[-149.021,-10.7539,474.132]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 128
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-123.783,-18.254,244.474] size=[20.8431,15.0002,459.315]
+Expected geometric world center=[-123.783,-18.254,244.474]; actual geometric world center=[-123.783,-18.254,244.474]; center delta=[0,0,0]
+Actual Box base-center pivot=[-123.783,-18.254,14.8169]; expected base-center pivot=[-123.783,-18.254,14.8169]
+Expected world AABB min=[-134.204,-25.7542,14.8169] max=[-113.361,-10.7539,474.132]
+Actual world AABB min=[-134.204,-25.7542,14.8169] max=[-113.361,-10.7539,474.132]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 129
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-141.613,-18.254,125.941] size=[14.8166,15.0002,14.8166]
+Expected geometric world center=[-141.613,-18.254,125.941]; actual geometric world center=[-141.613,-18.254,125.941]; center delta=[0,0,0]
+Actual Box base-center pivot=[-141.613,-18.254,118.533]; expected base-center pivot=[-141.613,-18.254,118.533]
+Expected world AABB min=[-149.021,-25.7542,118.533] max=[-134.204,-10.7539,133.35]
+Actual world AABB min=[-149.021,-25.7542,118.533] max=[-134.204,-10.7539,133.35]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 130
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-141.613,-18.254,177.8] size=[14.8166,15.0002,29.6332]
+Expected geometric world center=[-141.613,-18.254,177.8]; actual geometric world center=[-141.613,-18.254,177.8]; center delta=[0,0,0]
+Actual Box base-center pivot=[-141.613,-18.254,162.983]; expected base-center pivot=[-141.613,-18.254,162.983]
+Expected world AABB min=[-149.021,-25.7542,162.983] max=[-134.204,-10.7539,192.616]
+Actual world AABB min=[-149.021,-25.7542,162.983] max=[-134.204,-10.7539,192.616]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 131
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-141.613,-18.254,237.066] size=[14.8166,15.0002,29.6332]
+Expected geometric world center=[-141.613,-18.254,237.066]; actual geometric world center=[-141.613,-18.254,237.066]; center delta=[0,0,0]
+Actual Box base-center pivot=[-141.613,-18.254,222.25]; expected base-center pivot=[-141.613,-18.254,222.25]
+Expected world AABB min=[-149.021,-25.7542,222.25] max=[-134.204,-10.7539,251.883]
+Actual world AABB min=[-149.021,-25.7542,222.25] max=[-134.204,-10.7539,251.883]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 132
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-141.613,-18.254,288.924] size=[14.8166,15.0002,14.8166]
+Expected geometric world center=[-141.613,-18.254,288.924]; actual geometric world center=[-141.613,-18.254,288.924]; center delta=[0,0,3.05176e-05]
+Actual Box base-center pivot=[-141.613,-18.254,281.516]; expected base-center pivot=[-141.613,-18.254,281.516]
+Expected world AABB min=[-149.021,-25.7542,281.516] max=[-134.204,-10.7539,296.333]
+Actual world AABB min=[-149.021,-25.7542,281.516] max=[-134.204,-10.7539,296.333]
+AABB min delta=[0,0,0] max delta=[0,0,3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 133
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-141.613,-18.254,348.191] size=[14.8166,15.0002,14.8166]
+Expected geometric world center=[-141.613,-18.254,348.191]; actual geometric world center=[-141.613,-18.254,348.191]; center delta=[0,0,3.05176e-05]
+Actual Box base-center pivot=[-141.613,-18.254,340.782]; expected base-center pivot=[-141.613,-18.254,340.782]
+Expected world AABB min=[-149.021,-25.7542,340.782] max=[-134.204,-10.7539,355.599]
+Actual world AABB min=[-149.021,-25.7542,340.782] max=[-134.204,-10.7539,355.599]
+AABB min delta=[0,0,0] max delta=[0,0,3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 134
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-141.613,-18.254,407.457] size=[14.8166,15.0002,14.8166]
+Expected geometric world center=[-141.613,-18.254,407.457]; actual geometric world center=[-141.613,-18.254,407.457]; center delta=[0,0,3.05176e-05]
+Actual Box base-center pivot=[-141.613,-18.254,400.049]; expected base-center pivot=[-141.613,-18.254,400.049]
+Expected world AABB min=[-149.021,-25.7542,400.049] max=[-134.204,-10.7539,414.866]
+Actual world AABB min=[-149.021,-25.7542,400.049] max=[-134.204,-10.7539,414.866]
+AABB min delta=[0,0,0] max delta=[0,0,3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 135
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-141.613,-18.254,466.724] size=[14.8166,15.0002,14.8166]
+Expected geometric world center=[-141.613,-18.254,466.724]; actual geometric world center=[-141.613,-18.254,466.724]; center delta=[0,0,0]
+Actual Box base-center pivot=[-141.613,-18.254,459.315]; expected base-center pivot=[-141.613,-18.254,459.315]
+Expected world AABB min=[-149.021,-25.7542,459.315] max=[-134.204,-10.7539,474.132]
+Actual world AABB min=[-149.021,-25.7542,459.315] max=[-134.204,-10.7539,474.132]
+AABB min delta=[0,0,0] max delta=[0,0,3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 136
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-138.6,-18.254,63.7199] size=[35.4763,8.52356,112.439]
+Expected geometric world center=[-138.6,-18.254,63.7199]; actual geometric world center=[-138.6,-18.254,63.7199]; center delta=[0,0,0]
+Actual Box base-center pivot=[-138.6,-18.254,7.50024]; expected base-center pivot=[-138.6,-18.254,7.50024]
+Expected world AABB min=[-156.338,-22.5158,7.50024] max=[-120.861,-13.9922,119.94]
+Actual world AABB min=[-156.338,-22.5158,7.50024] max=[-120.861,-13.9922,119.94]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 137
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-56.2487,-14.9996,724.706] size=[112.499,30,204.018]
+Expected geometric world center=[-56.2487,-14.9996,724.706]; actual geometric world center=[-56.2487,-14.9996,724.706]; center delta=[0,0,0]
+Actual Box base-center pivot=[-56.2487,-14.9996,622.697]; expected base-center pivot=[-56.2487,-14.9996,622.697]
+Expected world AABB min=[-112.498,-29.9996,622.697] max=[0.000671387,0.000427246,826.715]
+Actual world AABB min=[-112.498,-29.9996,622.697] max=[0.000671387,0.000427246,826.715]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 138
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-53.6475,-14.9998,249.629] size=[107.295,30.0002,499.257]
+Expected geometric world center=[-53.6475,-14.9998,249.629]; actual geometric world center=[-53.6475,-14.9998,249.629]; center delta=[0,0,0]
+Actual Box base-center pivot=[-53.6475,-14.9998,0]; expected base-center pivot=[-53.6475,-14.9998,0]
+Expected world AABB min=[-107.295,-29.9999,0] max=[0.00012207,0.000305176,499.257]
+Actual world AABB min=[-107.295,-29.9999,0] max=[0.00012207,0.000305176,499.257]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 139
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-52.8201,-33.3087,9.32199] size=[105.64,3.30126,20.1564]
+Expected geometric world center=[-52.8201,-33.3087,9.32199]; actual geometric world center=[-52.8201,-33.3087,9.32199]; center delta=[0,0,0]
+Actual Box base-center pivot=[-52.8201,-33.3087,-0.756226]; expected base-center pivot=[-52.8201,-33.3087,-0.756226]
+Expected world AABB min=[-105.64,-34.9593,-0.756226] max=[0.00012207,-31.658,19.4002]
+Actual world AABB min=[-105.64,-34.9593,-0.756226] max=[0.00012207,-31.658,19.4002]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 140
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-1.65051,-28.9302,17.5752] size=[3.30126,5.45557,3.65011]
+Expected geometric world center=[-1.65051,-28.9302,17.5752]; actual geometric world center=[-1.65051,-28.9302,17.5752]; center delta=[0,0,0]
+Actual Box base-center pivot=[-1.65051,-28.9302,15.7501]; expected base-center pivot=[-1.65051,-28.9302,15.7501]
+Expected world AABB min=[-3.30114,-31.658,15.7501] max=[0.000119209,-26.2024,19.4002]
+Actual world AABB min=[-3.30114,-31.658,15.7501] max=[0.000119209,-26.2024,19.4002]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 141
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-54.4707,-28.9302,19.2258] size=[102.339,5.45557,0.34885]
+Expected geometric world center=[-54.4707,-28.9302,19.2258]; actual geometric world center=[-54.4707,-28.9302,19.2258]; center delta=[0,0,0]
+Actual Box base-center pivot=[-54.4707,-28.9302,19.0513]; expected base-center pivot=[-54.4707,-28.9302,19.0513]
+Expected world AABB min=[-105.64,-31.658,19.0513] max=[-3.30114,-26.2024,19.4002]
+Actual world AABB min=[-105.64,-31.658,19.0513] max=[-3.30114,-26.2024,19.4002]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 142
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-52.5133,-3.6759,0.884705] size=[105.027,16.8718,3.28209]
+Expected geometric world center=[-52.5133,-3.6759,0.884705]; actual geometric world center=[-52.5133,-3.6759,0.884705]; center delta=[0,0,0]
+Actual Box base-center pivot=[-52.5133,-3.6759,-0.756338]; expected base-center pivot=[-52.5133,-3.6759,-0.756338]
+Expected world AABB min=[-105.027,-12.1118,-0.756338] max=[6.10352e-05,4.76001,2.52575]
+Actual world AABB min=[-105.027,-12.1118,-0.756338] max=[6.10352e-05,4.76001,2.52575]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 143
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-1.64099,2.88827,10.963] size=[3.28209,3.74348,16.8746]
+Expected geometric world center=[-1.64099,2.88827,10.963]; actual geometric world center=[-1.64099,2.88827,10.963]; center delta=[0,0,0]
+Actual Box base-center pivot=[-1.64099,2.88827,2.52575]; expected base-center pivot=[-1.64099,2.88827,2.52575]
+Expected world AABB min=[-3.28203,1.01653,2.52575] max=[5.14984e-05,4.76001,19.4003]
+Actual world AABB min=[-3.28203,1.01653,2.52575] max=[5.14984e-05,4.76001,19.4003]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 144
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-54.1544,4.52931,10.963] size=[101.745,0.461399,16.8746]
+Expected geometric world center=[-54.1544,4.52931,10.963]; actual geometric world center=[-54.1544,4.52931,10.963]; center delta=[0,0,0]
+Actual Box base-center pivot=[-54.1544,4.52931,2.52575]; expected base-center pivot=[-54.1544,4.52931,2.52575]
+Expected world AABB min=[-105.027,4.29861,2.52575] max=[-3.28203,4.76001,19.4003]
+Actual world AABB min=[-105.027,4.29861,2.52575] max=[-3.28203,4.76001,19.4003]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 145
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-1.64099,-2.26556,17.5272] size=[3.28209,6.56417,3.74625]
+Expected geometric world center=[-1.64099,-2.26556,17.5272]; actual geometric world center=[-1.64099,-2.26556,17.5272]; center delta=[0,0,0]
+Actual Box base-center pivot=[-1.64099,-2.26556,15.6541]; expected base-center pivot=[-1.64099,-2.26556,15.6541]
+Expected world AABB min=[-3.28203,-5.54765,15.6541] max=[5.14984e-05,1.01653,19.4003]
+Actual world AABB min=[-3.28203,-5.54765,15.6541] max=[5.14984e-05,1.01653,19.4003]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 146
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-54.1544,-0.624519,19.1682] size=[101.745,9.84626,0.464165]
+Expected geometric world center=[-54.1544,-0.624519,19.1682]; actual geometric world center=[-54.1544,-0.624519,19.1682]; center delta=[0,0,0]
+Actual Box base-center pivot=[-54.1544,-0.624519,18.9362]; expected base-center pivot=[-54.1544,-0.624519,18.9362]
+Expected world AABB min=[-105.027,-5.54765,18.9362] max=[-3.28203,4.29861,19.4003]
+Actual world AABB min=[-105.027,-5.54765,18.9362] max=[-3.28203,4.29861,19.4003]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 147
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-95.9558,-0.325779,449.879] size=[14.2488,3.97985,60.6331]
+Expected geometric world center=[-95.9558,-0.325779,449.879]; actual geometric world center=[-95.9558,-0.325779,449.879]; center delta=[0,0,0]
+Actual Box base-center pivot=[-95.9558,-0.325779,419.563]; expected base-center pivot=[-95.9558,-0.325779,419.563]
+Expected world AABB min=[-103.08,-2.3157,419.563] max=[-88.8315,1.66415,480.196]
+Actual world AABB min=[-103.08,-2.3157,419.563] max=[-88.8315,1.66415,480.196]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 148
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-96.7126,68.3658,471.2] size=[1.5318,134.117,6.77417]
+Expected geometric world center=[-96.7126,68.3658,471.2]; actual geometric world center=[-96.7126,68.3658,471.2]; center delta=[0,0,0]
+Actual Box base-center pivot=[-96.7126,68.3658,467.813]; expected base-center pivot=[-96.7126,68.3658,467.813]
+Expected world AABB min=[-97.4785,1.30719,467.813] max=[-95.9467,135.424,474.588]
+Actual world AABB min=[-97.4785,1.30719,467.813] max=[-95.9467,135.424,474.588]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 149
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-99.574,68.3658,473.296] size=[4.19116,134.117,2.58301]
+Expected geometric world center=[-99.574,68.3658,473.296]; actual geometric world center=[-99.574,68.3658,473.296]; center delta=[0,0,0]
+Actual Box base-center pivot=[-99.574,68.3658,472.005]; expected base-center pivot=[-99.574,68.3658,472.005]
+Expected world AABB min=[-101.67,1.30719,472.005] max=[-97.4785,135.424,474.588]
+Actual world AABB min=[-101.67,1.30719,472.005] max=[-97.4785,135.424,474.588]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 150
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-98.4171,9.66388,431.265] size=[4.96979,16.5351,4.13377]
+Expected geometric world center=[-98.4171,9.66388,431.265]; actual geometric world center=[-98.4171,9.66388,431.265]; center delta=[0,0,0]
+Actual Box base-center pivot=[-98.4171,9.66388,429.198]; expected base-center pivot=[-98.4171,9.66388,429.198]
+Expected world AABB min=[-100.902,1.39634,429.198] max=[-95.9322,17.9314,433.332]
+Actual world AABB min=[-100.902,1.39634,429.198] max=[-95.9322,17.9314,433.332]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 151
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-96.3502,17.9314,435.399] size=[0.836018,33.0702,4.13377]
+Expected geometric world center=[-96.3502,17.9314,435.399]; actual geometric world center=[-96.3502,17.9314,435.399]; center delta=[0,0,-3.05176e-05]
+Actual Box base-center pivot=[-96.3502,17.9314,433.332]; expected base-center pivot=[-96.3502,17.9314,433.332]
+Expected world AABB min=[-96.7682,1.39634,433.332] max=[-95.9322,34.4665,437.466]
+Actual world AABB min=[-96.7682,1.39634,433.332] max=[-95.9322,34.4665,437.466]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 152
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-98.8351,24.1321,435.399] size=[4.13377,20.6688,4.13377]
+Expected geometric world center=[-98.8351,24.1321,435.399]; actual geometric world center=[-98.8351,24.1321,435.399]; center delta=[0,1.90735e-06,-3.05176e-05]
+Actual Box base-center pivot=[-98.8351,24.1321,433.332]; expected base-center pivot=[-98.8351,24.1321,433.332]
+Expected world AABB min=[-100.902,13.7976,433.332] max=[-96.7682,34.4665,437.466]
+Actual world AABB min=[-100.902,13.7976,433.332] max=[-96.7682,34.4665,437.466]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 153
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-96.3502,30.3327,439.533] size=[0.836018,33.0702,4.13377]
+Expected geometric world center=[-96.3502,30.3327,439.533]; actual geometric world center=[-96.3502,30.3327,439.533]; center delta=[0,0,0]
+Actual Box base-center pivot=[-96.3502,30.3327,437.466]; expected base-center pivot=[-96.3502,30.3327,437.466]
+Expected world AABB min=[-96.7682,13.7976,437.466] max=[-95.9322,46.8678,441.599]
+Actual world AABB min=[-96.7682,13.7976,437.466] max=[-95.9322,46.8678,441.599]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 154
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-98.8351,36.5334,439.533] size=[4.13377,20.6688,4.13377]
+Expected geometric world center=[-98.8351,36.5334,439.533]; actual geometric world center=[-98.8351,36.5334,439.533]; center delta=[0,0,0]
+Actual Box base-center pivot=[-98.8351,36.5334,437.466]; expected base-center pivot=[-98.8351,36.5334,437.466]
+Expected world AABB min=[-100.902,26.199,437.466] max=[-96.7682,46.8678,441.599]
+Actual world AABB min=[-100.902,26.199,437.466] max=[-96.7682,46.8678,441.599]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 155
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-98.4171,44.8009,443.666] size=[4.96979,28.9364,4.13377]
+Expected geometric world center=[-98.4171,44.8009,443.666]; actual geometric world center=[-98.4171,44.8009,443.666]; center delta=[0,0,0]
+Actual Box base-center pivot=[-98.4171,44.8009,441.599]; expected base-center pivot=[-98.4171,44.8009,441.599]
+Expected world AABB min=[-100.902,30.3327,441.599] max=[-95.9322,59.2691,445.733]
+Actual world AABB min=[-100.902,30.3327,441.599] max=[-95.9322,59.2691,445.733]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 156
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-98.4171,59.2691,447.8] size=[4.96979,33.0702,4.13377]
+Expected geometric world center=[-98.4171,59.2691,447.8]; actual geometric world center=[-98.4171,59.2691,447.8]; center delta=[0,0,-3.05176e-05]
+Actual Box base-center pivot=[-98.4171,59.2691,445.733]; expected base-center pivot=[-98.4171,59.2691,445.733]
+Expected world AABB min=[-100.902,42.734,445.733] max=[-95.9322,75.8042,449.867]
+Actual world AABB min=[-100.902,42.734,445.733] max=[-95.9322,75.8042,449.867]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 157
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-98.4171,71.6704,451.934] size=[4.96979,33.0702,4.13377]
+Expected geometric world center=[-98.4171,71.6704,451.934]; actual geometric world center=[-98.4171,71.6704,451.934]; center delta=[0,0,0]
+Actual Box base-center pivot=[-98.4171,71.6704,449.867]; expected base-center pivot=[-98.4171,71.6704,449.867]
+Expected world AABB min=[-100.902,55.1353,449.867] max=[-95.9322,88.2055,454.001]
+Actual world AABB min=[-100.902,55.1353,449.867] max=[-95.9322,88.2055,454.001]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 158
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-98.4171,86.1386,456.068] size=[4.96979,28.9364,4.13377]
+Expected geometric world center=[-98.4171,86.1386,456.068]; actual geometric world center=[-98.4171,86.1386,456.068]; center delta=[0,0,0]
+Actual Box base-center pivot=[-98.4171,86.1386,454.001]; expected base-center pivot=[-98.4171,86.1386,454.001]
+Expected world AABB min=[-100.902,71.6704,454.001] max=[-95.9322,100.607,458.135]
+Actual world AABB min=[-100.902,71.6704,454.001] max=[-95.9322,100.607,458.135]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 159
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-98.4171,100.607,460.201] size=[4.96979,33.0702,4.13377]
+Expected geometric world center=[-98.4171,100.607,460.201]; actual geometric world center=[-98.4171,100.607,460.201]; center delta=[0,0,-3.05176e-05]
+Actual Box base-center pivot=[-98.4171,100.607,458.135]; expected base-center pivot=[-98.4171,100.607,458.135]
+Expected world AABB min=[-100.902,84.0717,458.135] max=[-95.9322,117.142,462.268]
+Actual world AABB min=[-100.902,84.0717,458.135] max=[-95.9322,117.142,462.268]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 160
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-98.4171,113.008,464.335] size=[4.96979,33.0702,4.13377]
+Expected geometric world center=[-98.4171,113.008,464.335]; actual geometric world center=[-98.4171,113.008,464.335]; center delta=[0,-7.62939e-06,0]
+Actual Box base-center pivot=[-98.4171,113.008,462.268]; expected base-center pivot=[-98.4171,113.008,462.268]
+Expected world AABB min=[-100.902,96.473,462.268] max=[-95.9322,129.543,466.402]
+Actual world AABB min=[-100.902,96.473,462.268] max=[-95.9322,129.543,466.402]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 161
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-98.4171,121.276,468.469] size=[4.96979,16.5351,4.13377]
+Expected geometric world center=[-98.4171,121.276,468.469]; actual geometric world center=[-98.4171,121.276,468.469]; center delta=[0,0,0]
+Actual Box base-center pivot=[-98.4171,121.276,466.402]; expected base-center pivot=[-98.4171,121.276,466.402]
+Expected world AABB min=[-100.902,113.008,466.402] max=[-95.9322,129.543,470.536]
+Actual world AABB min=[-100.902,113.008,466.402] max=[-95.9322,129.543,470.536]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 162
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-98.8351,131.61,469.135] size=[4.13377,4.13377,5.46584]
+Expected geometric world center=[-98.8351,131.61,469.135]; actual geometric world center=[-98.8351,131.61,469.135]; center delta=[0,0,3.05176e-05]
+Actual Box base-center pivot=[-98.8351,131.61,466.402]; expected base-center pivot=[-98.8351,131.61,466.402]
+Expected world AABB min=[-100.902,129.543,466.402] max=[-96.7682,133.677,471.868]
+Actual world AABB min=[-100.902,129.543,466.402] max=[-96.7682,133.677,471.868]
+AABB min delta=[0,0,0] max delta=[0,0,3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 163
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-98.8351,127.476,471.202] size=[4.13377,4.13377,1.33208]
+Expected geometric world center=[-98.8351,127.476,471.202]; actual geometric world center=[-98.8351,127.476,471.202]; center delta=[0,0,0]
+Actual Box base-center pivot=[-98.8351,127.476,470.536]; expected base-center pivot=[-98.8351,127.476,470.536]
+Expected world AABB min=[-100.902,125.409,470.536] max=[-96.7682,129.543,471.868]
+Actual world AABB min=[-100.902,125.409,470.536] max=[-96.7682,129.543,471.868]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 164
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-93.0285,2.32117,451.399] size=[5.84592,1.441,46.1122]
+Expected geometric world center=[-93.0285,2.32117,451.399]; actual geometric world center=[-93.0285,2.32117,451.399]; center delta=[0,0,0]
+Actual Box base-center pivot=[-93.0285,2.32117,428.343]; expected base-center pivot=[-93.0285,2.32117,428.343]
+Expected world AABB min=[-95.9514,1.60066,428.343] max=[-90.1055,3.04167,474.455]
+Actual world AABB min=[-95.9514,1.60066,428.343] max=[-90.1055,3.04167,474.455]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 165
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-95.2309,5.14533,451.399] size=[1.441,4.20731,46.1122]
+Expected geometric world center=[-95.2309,5.14533,451.399]; actual geometric world center=[-95.2309,5.14533,451.399]; center delta=[0,0,0]
+Actual Box base-center pivot=[-95.2309,5.14533,428.343]; expected base-center pivot=[-95.2309,5.14533,428.343]
+Expected world AABB min=[-95.9514,3.04167,428.343] max=[-94.5104,7.24899,474.455]
+Actual world AABB min=[-95.9514,3.04167,428.343] max=[-94.5104,7.24899,474.455]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 166
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-75.1046,76.4382,473.487] size=[9.40909,157.505,3.75803]
+Expected geometric world center=[-75.1046,76.4382,473.487]; actual geometric world center=[-75.1046,76.4382,473.487]; center delta=[0,0,0]
+Actual Box base-center pivot=[-75.1046,76.4382,471.608]; expected base-center pivot=[-75.1046,76.4382,471.608]
+Expected world AABB min=[-79.8091,-2.31452,471.608] max=[-70.4,155.191,475.366]
+Actual world AABB min=[-79.8091,-2.31452,471.608] max=[-70.4,155.191,475.366]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 167
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-75.1045,133.389,485.878] size=[9.40903,34.5433,9.86951]
+Expected geometric world center=[-75.1045,133.389,485.878]; actual geometric world center=[-75.1045,133.389,485.878]; center delta=[0,0,0]
+Actual Box base-center pivot=[-75.1045,133.389,480.944]; expected base-center pivot=[-75.1045,133.389,480.944]
+Expected world AABB min=[-79.809,116.118,480.944] max=[-70.4,150.661,490.813]
+Actual world AABB min=[-79.809,116.118,480.944] max=[-70.4,150.661,490.813]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 168
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-75.1045,153.128,483.411] size=[9.40903,4.93475,4.93475]
+Expected geometric world center=[-75.1045,153.128,483.411]; actual geometric world center=[-75.1045,153.128,483.411]; center delta=[0,0,0]
+Actual Box base-center pivot=[-75.1045,153.128,480.944]; expected base-center pivot=[-75.1045,153.128,480.944]
+Expected world AABB min=[-79.809,150.661,480.944] max=[-70.4,155.596,485.878]
+Actual world AABB min=[-79.809,150.661,480.944] max=[-70.4,155.596,485.878]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 169
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-75.1045,93.9113,490.813] size=[9.40903,34.5433,9.86951]
+Expected geometric world center=[-75.1045,93.9113,490.813]; actual geometric world center=[-75.1045,93.9113,490.813]; center delta=[0,0,0]
+Actual Box base-center pivot=[-75.1045,93.9113,485.878]; expected base-center pivot=[-75.1045,93.9113,485.878]
+Expected world AABB min=[-79.809,76.6396,485.878] max=[-70.4,111.183,495.748]
+Actual world AABB min=[-79.809,76.6396,485.878] max=[-70.4,111.183,495.748]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 170
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-75.1045,113.65,488.346] size=[9.40903,4.93475,4.93475]
+Expected geometric world center=[-75.1045,113.65,488.346]; actual geometric world center=[-75.1045,113.65,488.346]; center delta=[0,0,0]
+Actual Box base-center pivot=[-75.1045,113.65,485.878]; expected base-center pivot=[-75.1045,113.65,485.878]
+Expected world AABB min=[-79.809,111.183,485.878] max=[-70.4,116.118,490.813]
+Actual world AABB min=[-79.809,111.183,485.878] max=[-70.4,116.118,490.813]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 171
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-75.1045,54.4332,495.748] size=[9.40903,34.5433,9.86951]
+Expected geometric world center=[-75.1045,54.4332,495.748]; actual geometric world center=[-75.1045,54.4332,495.748]; center delta=[0,3.8147e-06,0]
+Actual Box base-center pivot=[-75.1045,54.4332,490.813]; expected base-center pivot=[-75.1045,54.4332,490.813]
+Expected world AABB min=[-79.809,37.1616,490.813] max=[-70.4,71.7049,500.683]
+Actual world AABB min=[-79.809,37.1616,490.813] max=[-70.4,71.7049,500.683]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 172
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-75.1045,74.1723,493.281] size=[9.40903,4.93475,4.93475]
+Expected geometric world center=[-75.1045,74.1723,493.281]; actual geometric world center=[-75.1045,74.1723,493.281]; center delta=[0,0,0]
+Actual Box base-center pivot=[-75.1045,74.1723,490.813]; expected base-center pivot=[-75.1045,74.1723,490.813]
+Expected world AABB min=[-79.809,71.7049,490.813] max=[-70.4,76.6396,495.748]
+Actual world AABB min=[-79.809,71.7049,490.813] max=[-70.4,76.6396,495.748]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 173
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-75.1045,14.9552,500.38] size=[9.40903,34.5433,9.2634]
+Expected geometric world center=[-75.1045,14.9552,500.38]; actual geometric world center=[-75.1045,14.9552,500.38]; center delta=[0,0,0]
+Actual Box base-center pivot=[-75.1045,14.9552,495.748]; expected base-center pivot=[-75.1045,14.9552,495.748]
+Expected world AABB min=[-79.809,-2.31643,495.748] max=[-70.4,32.2268,505.011]
+Actual world AABB min=[-79.809,-2.31643,495.748] max=[-70.4,32.2268,505.011]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 174
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-75.1045,34.6942,498.215] size=[9.40903,4.93475,4.93475]
+Expected geometric world center=[-75.1045,34.6942,498.215]; actual geometric world center=[-75.1045,34.6942,498.215]; center delta=[0,0,0]
+Actual Box base-center pivot=[-75.1045,34.6942,495.748]; expected base-center pivot=[-75.1045,34.6942,495.748]
+Expected world AABB min=[-79.809,32.2268,495.748] max=[-70.4,37.1616,500.683]
+Actual world AABB min=[-79.809,32.2268,495.748] max=[-70.4,37.1616,500.683]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 175
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-75.1046,150.111,479.408] size=[7.94138,3.7581,8.08347]
+Expected geometric world center=[-75.1046,150.111,479.408]; actual geometric world center=[-75.1046,150.111,479.408]; center delta=[0,0,0]
+Actual Box base-center pivot=[-75.1046,150.111,475.366]; expected base-center pivot=[-75.1046,150.111,475.366]
+Expected world AABB min=[-79.0753,148.232,475.366] max=[-71.1339,151.99,483.45]
+Actual world AABB min=[-79.0753,148.232,475.366] max=[-71.1339,151.99,483.45]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 176
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-74.6451,20.9726,487.8] size=[6.0498,36.5804,27.2403]
+Expected geometric world center=[-74.6451,20.9726,487.8]; actual geometric world center=[-74.6451,20.9726,487.8]; center delta=[0,0,0]
+Actual Box base-center pivot=[-74.6451,20.9726,474.18]; expected base-center pivot=[-74.6451,20.9726,474.18]
+Expected world AABB min=[-77.67,2.68236,474.18] max=[-71.6202,39.2628,501.42]
+Actual world AABB min=[-77.67,2.68236,474.18] max=[-71.6202,39.2628,501.42]
+AABB min delta=[0,0,0] max delta=[0,0,0]
+
+[WORLD-SPACE BOX CHECK] Box 177
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-74.6451,57.553,485.611] size=[6.0498,36.5804,22.8628]
+Expected geometric world center=[-74.6451,57.553,485.611]; actual geometric world center=[-74.6451,57.553,485.611]; center delta=[0,0,3.05176e-05]
+Actual Box base-center pivot=[-74.6451,57.553,474.18]; expected base-center pivot=[-74.6451,57.553,474.18]
+Expected world AABB min=[-77.67,39.2628,474.18] max=[-71.6202,75.8432,497.043]
+Actual world AABB min=[-77.67,39.2628,474.18] max=[-71.6202,75.8432,497.043]
+AABB min delta=[0,0,0] max delta=[0,0,3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 178
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-74.6451,94.1334,483.325] size=[6.0498,36.5804,18.2902]
+Expected geometric world center=[-74.6451,94.1334,483.325]; actual geometric world center=[-74.6451,94.1334,483.325]; center delta=[0,0,-3.05176e-05]
+Actual Box base-center pivot=[-74.6451,94.1334,474.18]; expected base-center pivot=[-74.6451,94.1334,474.18]
+Expected world AABB min=[-77.67,75.8432,474.18] max=[-71.6202,112.424,492.47]
+Actual world AABB min=[-77.67,75.8432,474.18] max=[-71.6202,112.424,492.47]
+AABB min delta=[0,0,0] max delta=[0,0,-3.05176e-05]
+
+[WORLD-SPACE BOX CHECK] Box 179
+Active coordinate system forced to WORLD for Box create/transform assignment.
+3ds Max Box primitive uses center-of-base pivot; transform translation is corrected by -localZ*(height/2).
+Source objectTransform=(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+localCenter=[-74.6451,130.714,481.039] size=[6.0498,36.5804,13.7177]
+Expected geometric world center=[-74.6451,130.714,481.039]; actual geometric world center=[-74.6451,130.714,481.039]; center delta=[0,0,0]
+Actual Box base-center pivot=[-74.6451,130.714,474.18]; expected base-center pivot=[-74.6451,130.714,474.18]
+Expected world AABB min=[-77.67,112.424,474.18] max=[-71.6202,149.004,487.898]
+Actual world AABB min=[-77.67,112.424,474.18] max=[-71.6202,149.004,487.898]
+AABB min delta=[0,0,0] max delta=[0,0,0]

@@ -1,0 +1,230 @@
+2026-12-16 20:30:07,078 [INFO] Input: 1082 vertices, 2064 triangles; bounds=[-400.00030517578125, -110.2978515625, -413.735595703125]..[400.00030517578125, 110.2978515625, 413.735595703125]
+2026-12-16 20:30:07,084 [INFO] Detected 50 connected mesh component(s); each will be voxelized independently to prevent cross-gap filling
+2026-12-16 20:30:07,084 [INFO] Component 1/50: 16 vertices, 28 triangles, bounds=[-400.00030517578125, -75.29791259765625, 209.7174072265625]..[-282.78558349609375, -45.29778289794922, 413.735595703125]
+2026-12-16 20:30:07,084 [INFO] UBX grid: 19 x 5 x 32 (3040 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,104 [INFO] Occupied surface voxels: 1510
+2026-12-16 20:30:07,104 [INFO] Exterior flood fill: visited 0 exterior cells; added 1530 enclosed interior voxels
+2026-12-16 20:30:07,113 [INFO] Component 2/50: 96 vertices, 188 triangles, bounds=[-400.000244140625, -110.2978515625, 85.7716064453125]..[400.00006103515625, -17.254150390625, 210.74249267578125]
+2026-12-16 20:30:07,113 [INFO] UBX grid: 32 x 4 x 5 (640 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,201 [INFO] Occupied surface voxels: 460
+2026-12-16 20:30:07,202 [INFO] Exterior flood fill: visited 0 exterior cells; added 180 enclosed interior voxels
+2026-12-16 20:30:07,204 [INFO] Component 3/50: 12 vertices, 20 triangles, bounds=[-400.000244140625, -75.29803466796875, -412.979248046875]..[-286.874267578125, -45.2978515625, 87.0455322265625]
+2026-12-16 20:30:07,204 [INFO] UBX grid: 8 x 2 x 32 (512 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,217 [INFO] Occupied surface voxels: 512
+2026-12-16 20:30:07,217 [INFO] Exterior flood fill: visited 0 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:07,225 [INFO] Component 4/50: 16 vertices, 18 triangles, bounds=[-400.000244140625, -57.4100341796875, -413.7355041503906]..[-287.65032958984375, -40.53814697265625, -393.57904052734375]
+2026-12-16 20:30:07,226 [INFO] UBX grid: 32 x 5 x 6 (960 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,237 [INFO] Occupied surface voxels: 384
+2026-12-16 20:30:07,238 [INFO] Open/non-manifold input: using conservative surface-shell voxels (no solid fill)
+2026-12-16 20:30:07,240 [INFO] Component 5/50: 16 vertices, 18 triangles, bounds=[-400.00006103515625, -80.25732421875, -413.735595703125]..[-287.55029296875, -71.5006103515625, -393.57891845703125]
+2026-12-16 20:30:07,240 [INFO] UBX grid: 32 x 3 x 6 (576 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,252 [INFO] Occupied surface voxels: 256
+2026-12-16 20:30:07,252 [INFO] Open/non-manifold input: using conservative surface-shell voxels (no solid fill)
+2026-12-16 20:30:07,255 [INFO] Component 6/50: 8 vertices, 12 triangles, bounds=[-332.48040771484375, -47.6124267578125, 58.62884521484375]..[-323.0711669921875, 109.89300537109375, 62.38690185546875]
+2026-12-16 20:30:07,255 [INFO] UBX grid: 2 x 32 x 1 (64 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,263 [INFO] Occupied surface voxels: 64
+2026-12-16 20:30:07,263 [INFO] Exterior flood fill: visited 0 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:07,264 [INFO] Component 7/50: 8 vertices, 12 triangles, bounds=[-332.4803466796875, -47.61432647705078, 67.96441650390625]..[-323.0711669921875, 110.2978515625, 92.03204345703125]
+2026-12-16 20:30:07,264 [INFO] UBX grid: 2 x 32 x 5 (320 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,272 [INFO] Occupied surface voxels: 120
+2026-12-16 20:30:07,272 [INFO] Exterior flood fill: visited 200 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:07,274 [INFO] Component 8/50: 8 vertices, 12 triangles, bounds=[-331.74652099609375, 102.93391418457031, 62.386871337890625]..[-323.80511474609375, 106.69192504882812, 70.4703369140625]
+2026-12-16 20:30:07,274 [INFO] UBX grid: 32 x 15 x 32 (15360 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,283 [INFO] Occupied surface voxels: 3660
+2026-12-16 20:30:07,283 [INFO] Exterior flood fill: visited 0 exterior cells; added 11700 enclosed interior voxels
+2026-12-16 20:30:07,292 [INFO] Component 9/50: 8 vertices, 12 triangles, bounds=[-331.26025390625, -42.61554718017578, 61.200653076171875]..[-325.2103271484375, 103.70614624023438, 88.4410400390625]
+2026-12-16 20:30:07,293 [INFO] UBX grid: 2 x 32 x 6 (384 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,301 [INFO] Occupied surface voxels: 288
+2026-12-16 20:30:07,301 [INFO] Exterior flood fill: visited 96 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:07,303 [INFO] Component 10/50: 68 vertices, 132 triangles, bounds=[-325.85546875, -41.256622314453125, 61.617431640625]..[322.5495910644531, 93.73234558105469, 86.776123046875]
+2026-12-16 20:30:07,303 [INFO] UBX grid: 32 x 7 x 2 (448 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,389 [INFO] Occupied surface voxels: 320
+2026-12-16 20:30:07,390 [INFO] Exterior flood fill: visited 128 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:07,391 [INFO] Component 11/50: 20 vertices, 36 triangles, bounds=[-324.0791015625, 93.36061096191406, 59.864410400390625]..[320.7748107910156, 104.61471557617188, 73.763916015625]
+2026-12-16 20:30:07,391 [INFO] UBX grid: 32 x 1 x 1 (32 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,416 [INFO] Occupied surface voxels: 32
+2026-12-16 20:30:07,417 [INFO] Exterior flood fill: visited 0 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:07,417 [INFO] Component 12/50: 8 vertices, 12 triangles, bounds=[-317.4061279296875, -47.61359786987305, 6.583343505859375]..[-303.1573486328125, -43.63374328613281, 67.21652221679688]
+2026-12-16 20:30:07,417 [INFO] UBX grid: 8 x 3 x 32 (768 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,426 [INFO] Occupied surface voxels: 588
+2026-12-16 20:30:07,427 [INFO] Exterior flood fill: visited 0 exterior cells; added 180 enclosed interior voxels
+2026-12-16 20:30:07,435 [INFO] Component 13/50: 12 vertices, 20 triangles, bounds=[-316.132080078125, -43.69723129272461, 15.36370849609375]..[-310.28607177734375, -38.04890823364258, 61.475921630859375]
+2026-12-16 20:30:07,435 [INFO] UBX grid: 5 x 4 x 32 (640 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,449 [INFO] Occupied surface voxels: 352
+2026-12-16 20:30:07,449 [INFO] Exterior flood fill: visited 288 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:07,457 [INFO] Component 14/50: 12 vertices, 20 triangles, bounds=[-310.305419921875, -43.90147018432617, 16.21875]..[-305.3355712890625, 88.37907409667969, 58.88861083984375]
+2026-12-16 20:30:07,457 [INFO] UBX grid: 2 x 32 x 11 (704 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,471 [INFO] Occupied surface voxels: 118
+2026-12-16 20:30:07,472 [INFO] Exterior flood fill: visited 586 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:07,477 [INFO] Component 15/50: 12 vertices, 20 triangles, bounds=[-310.29095458984375, -43.99052810668945, 54.83392333984375]..[-304.56787109375, 90.12643432617188, 61.608184814453125]
+2026-12-16 20:30:07,477 [INFO] UBX grid: 2 x 32 x 2 (128 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,490 [INFO] Occupied surface voxels: 96
+2026-12-16 20:30:07,490 [INFO] Exterior flood fill: visited 32 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:07,492 [INFO] Component 16/50: 62 vertices, 124 triangles, bounds=[-295.082763671875, -83.23930358886719, -412.97906494140625]..[296.6382141113281, -37.5702018737793, 86.15289306640625]
+2026-12-16 20:30:07,492 [INFO] UBX grid: 32 x 3 x 27 (2592 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,573 [INFO] Occupied surface voxels: 726
+2026-12-16 20:30:07,575 [INFO] Exterior flood fill: visited 1866 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:07,583 [INFO] Component 17/50: 148 vertices, 348 triangles, bounds=[-285.0472412109375, -71.05247497558594, -412.97900390625]..[-179.0948486328125, -56.052101135253906, 61.15283203125]
+2026-12-16 20:30:07,583 [INFO] UBX grid: 8 x 2 x 32 (512 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,717 [INFO] Occupied surface voxels: 336
+2026-12-16 20:30:07,718 [INFO] Exterior flood fill: visited 176 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:07,727 [INFO] Component 18/50: 8 vertices, 12 triangles, bounds=[-283.0413818359375, -69.81742858886719, 210.64813232421875]..[-274.65374755859375, -49.81743240356445, 413.6732177734375]
+2026-12-16 20:30:07,727 [INFO] UBX grid: 2 x 4 x 32 (256 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,735 [INFO] Occupied surface voxels: 256
+2026-12-16 20:30:07,735 [INFO] Exterior flood fill: visited 0 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:07,743 [INFO] Component 19/50: 8 vertices, 12 triangles, bounds=[-277.5472412109375, -67.81407165527344, -405.47900390625]..[-233.946044921875, -59.29038619995117, -293.03973388671875]
+2026-12-16 20:30:07,743 [INFO] UBX grid: 13 x 3 x 32 (1248 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,751 [INFO] Occupied surface voxels: 918
+2026-12-16 20:30:07,752 [INFO] Exterior flood fill: visited 0 exterior cells; added 330 enclosed interior voxels
+2026-12-16 20:30:07,760 [INFO] Component 20/50: 20 vertices, 32 triangles, bounds=[-274.65374755859375, -69.81742858886719, 210.64801025390625]..[288.26104736328125, -49.81720733642578, 413.67333984375]
+2026-12-16 20:30:07,760 [INFO] UBX grid: 32 x 2 x 12 (768 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,781 [INFO] Occupied surface voxels: 86
+2026-12-16 20:30:07,782 [INFO] Exterior flood fill: visited 682 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:07,786 [INFO] Component 21/50: 8 vertices, 12 triangles, bounds=[-274.65374755859375, -69.81742858886719, 403.67279052734375]..[279.8734130859375, -49.81720733642578, 413.67327880859375]
+2026-12-16 20:30:07,786 [INFO] UBX grid: 32 x 2 x 1 (64 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,794 [INFO] Occupied surface voxels: 64
+2026-12-16 20:30:07,794 [INFO] Exterior flood fill: visited 0 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:07,795 [INFO] Component 22/50: 8 vertices, 12 triangles, bounds=[-274.65374755859375, -67.28411102294922, 307.98345947265625]..[279.87347412109375, -52.35028839111328, 316.3380126953125]
+2026-12-16 20:30:07,795 [INFO] UBX grid: 32 x 1 x 1 (32 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,803 [INFO] Occupied surface voxels: 32
+2026-12-16 20:30:07,803 [INFO] Exterior flood fill: visited 0 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:07,804 [INFO] Component 23/50: 8 vertices, 12 triangles, bounds=[-230.196044921875, -67.81400299072266, -405.47894287109375]..[-186.5948486328125, -59.290374755859375, -293.03973388671875]
+2026-12-16 20:30:07,804 [INFO] UBX grid: 13 x 3 x 32 (1248 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,812 [INFO] Occupied surface voxels: 918
+2026-12-16 20:30:07,813 [INFO] Exterior flood fill: visited 0 exterior cells; added 330 enclosed interior voxels
+2026-12-16 20:30:07,821 [INFO] Component 24/50: 148 vertices, 348 triangles, bounds=[-169.1304931640625, -71.05233764648438, -412.97900390625]..[-63.178131103515625, -56.05208206176758, 61.15283203125]
+2026-12-16 20:30:07,821 [INFO] UBX grid: 8 x 2 x 32 (512 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,955 [INFO] Occupied surface voxels: 336
+2026-12-16 20:30:07,956 [INFO] Exterior flood fill: visited 176 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:07,965 [INFO] Component 25/50: 8 vertices, 12 triangles, bounds=[-168.50872802734375, -69.81743621826172, 220.64801025390625]..[-158.98797607421875, -49.81743621826172, 403.67279052734375]
+2026-12-16 20:30:07,965 [INFO] UBX grid: 2 x 4 x 32 (256 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,973 [INFO] Occupied surface voxels: 256
+2026-12-16 20:30:07,974 [INFO] Exterior flood fill: visited 0 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:07,982 [INFO] Component 26/50: 8 vertices, 12 triangles, bounds=[-161.6304931640625, -67.81399536132812, -405.47894287109375]..[-118.029296875, -59.290367126464844, -293.03973388671875]
+2026-12-16 20:30:07,982 [INFO] UBX grid: 13 x 3 x 32 (1248 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:07,991 [INFO] Occupied surface voxels: 918
+2026-12-16 20:30:07,991 [INFO] Exterior flood fill: visited 0 exterior cells; added 330 enclosed interior voxels
+2026-12-16 20:30:07,998 [INFO] Component 27/50: 8 vertices, 12 triangles, bounds=[-114.279296875, -67.81398010253906, -405.47894287109375]..[-70.67813110351562, -59.29035568237305, -293.03973388671875]
+2026-12-16 20:30:07,999 [INFO] UBX grid: 13 x 3 x 32 (1248 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,007 [INFO] Occupied surface voxels: 918
+2026-12-16 20:30:08,007 [INFO] Exterior flood fill: visited 0 exterior cells; added 330 enclosed interior voxels
+2026-12-16 20:30:08,015 [INFO] Component 28/50: 8 vertices, 12 triangles, bounds=[-57.603302001953125, -69.8173828125, 220.64801025390625]..[-48.082550048828125, -49.81737518310547, 403.6728515625]
+2026-12-16 20:30:08,015 [INFO] UBX grid: 2 x 4 x 32 (256 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,023 [INFO] Occupied surface voxels: 256
+2026-12-16 20:30:08,024 [INFO] Exterior flood fill: visited 0 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:08,031 [INFO] Component 29/50: 24 vertices, 44 triangles, bounds=[-53.178131103515625, -70.62358093261719, -41.29547119140625]..[226.16195678710938, -54.328697204589844, 64.963623046875]
+2026-12-16 20:30:08,031 [INFO] UBX grid: 32 x 2 x 13 (832 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,060 [INFO] Occupied surface voxels: 232
+2026-12-16 20:30:08,060 [INFO] Exterior flood fill: visited 600 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:08,064 [INFO] Component 30/50: 8 vertices, 12 triangles, bounds=[-53.178131103515625, -65.66809844970703, -412.97900390625]..[226.16195678710938, -57.667991638183594, -407.97894287109375]
+2026-12-16 20:30:08,065 [INFO] UBX grid: 32 x 1 x 1 (32 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,073 [INFO] Occupied surface voxels: 32
+2026-12-16 20:30:08,073 [INFO] Exterior flood fill: visited 0 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:08,074 [INFO] Component 31/50: 8 vertices, 12 triangles, bounds=[1.33770751953125, -68.12359619140625, -41.29541015625]..[6.337677001953125, -63.12359619140625, 36.1597900390625]
+2026-12-16 20:30:08,074 [INFO] UBX grid: 3 x 3 x 32 (288 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,082 [INFO] Occupied surface voxels: 258
+2026-12-16 20:30:08,082 [INFO] Exterior flood fill: visited 0 exterior cells; added 30 enclosed interior voxels
+2026-12-16 20:30:08,089 [INFO] Component 32/50: 8 vertices, 12 triangles, bounds=[15.45526123046875, -68.12359619140625, -41.29541015625]..[20.455291748046875, -63.123592376708984, 36.1597900390625]
+2026-12-16 20:30:08,089 [INFO] UBX grid: 3 x 3 x 32 (288 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,101 [INFO] Occupied surface voxels: 258
+2026-12-16 20:30:08,101 [INFO] Exterior flood fill: visited 0 exterior cells; added 30 enclosed interior voxels
+2026-12-16 20:30:08,109 [INFO] Component 33/50: 8 vertices, 12 triangles, bounds=[53.302093505859375, -69.8173828125, 220.64801025390625]..[62.822845458984375, -49.8173828125, 403.6728515625]
+2026-12-16 20:30:08,109 [INFO] UBX grid: 2 x 4 x 32 (256 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,117 [INFO] Occupied surface voxels: 256
+2026-12-16 20:30:08,117 [INFO] Exterior flood fill: visited 0 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:08,126 [INFO] Component 34/50: 8 vertices, 12 triangles, bounds=[152.52828979492188, -68.12350463867188, -41.29547119140625]..[157.52828979492188, -63.12350845336914, 36.15985107421875]
+2026-12-16 20:30:08,126 [INFO] UBX grid: 3 x 3 x 32 (288 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,134 [INFO] Occupied surface voxels: 258
+2026-12-16 20:30:08,134 [INFO] Exterior flood fill: visited 0 exterior cells; added 30 enclosed interior voxels
+2026-12-16 20:30:08,142 [INFO] Component 35/50: 8 vertices, 12 triangles, bounds=[164.20755004882812, -69.81739044189453, 220.64801025390625]..[173.72830200195312, -49.8173828125, 403.67279052734375]
+2026-12-16 20:30:08,142 [INFO] UBX grid: 2 x 4 x 32 (256 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,150 [INFO] Occupied surface voxels: 256
+2026-12-16 20:30:08,150 [INFO] Exterior flood fill: visited 0 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:08,159 [INFO] Component 36/50: 8 vertices, 12 triangles, bounds=[166.64596557617188, -68.12350463867188, -41.29547119140625]..[171.64596557617188, -63.123504638671875, 36.15985107421875]
+2026-12-16 20:30:08,159 [INFO] UBX grid: 3 x 3 x 32 (288 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,167 [INFO] Occupied surface voxels: 258
+2026-12-16 20:30:08,167 [INFO] Exterior flood fill: visited 0 exterior cells; added 30 enclosed interior voxels
+2026-12-16 20:30:08,175 [INFO] Component 37/50: 88 vertices, 200 triangles, bounds=[236.16195678710938, -71.05226135253906, -412.97900390625]..[286.6382751464844, -56.0520133972168, 61.15277099609375]
+2026-12-16 20:30:08,176 [INFO] UBX grid: 4 x 2 x 32 (256 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,269 [INFO] Occupied surface voxels: 212
+2026-12-16 20:30:08,269 [INFO] Exterior flood fill: visited 44 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:08,278 [INFO] Component 38/50: 8 vertices, 12 triangles, bounds=[243.66195678710938, -67.81385803222656, -405.47900390625]..[279.1382751464844, -59.2902946472168, -293.03973388671875]
+2026-12-16 20:30:08,278 [INFO] UBX grid: 11 x 3 x 32 (1056 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,286 [INFO] Occupied surface voxels: 786
+2026-12-16 20:30:08,286 [INFO] Exterior flood fill: visited 0 exterior cells; added 270 enclosed interior voxels
+2026-12-16 20:30:08,294 [INFO] Component 39/50: 16 vertices, 28 triangles, bounds=[287.50146484375, -75.29767608642578, 209.7174072265625]..[400.00030517578125, -45.29766845703125, 413.735595703125]
+2026-12-16 20:30:08,295 [INFO] UBX grid: 18 x 5 x 32 (2880 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,313 [INFO] Occupied surface voxels: 1440
+2026-12-16 20:30:08,313 [INFO] Exterior flood fill: visited 0 exterior cells; added 1440 enclosed interior voxels
+2026-12-16 20:30:08,322 [INFO] Component 40/50: 12 vertices, 20 triangles, bounds=[292.70452880859375, -75.2979736328125, -412.979248046875]..[399.999755859375, -45.29779052734375, 86.27801513671875]
+2026-12-16 20:30:08,322 [INFO] UBX grid: 7 x 2 x 32 (448 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,335 [INFO] Occupied surface voxels: 448
+2026-12-16 20:30:08,335 [INFO] Exterior flood fill: visited 0 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:08,343 [INFO] Component 41/50: 16 vertices, 18 triangles, bounds=[294.35931396484375, -80.25738525390625, -413.7354736328125]..[399.999755859375, -71.50054931640625, -393.57904052734375]
+2026-12-16 20:30:08,344 [INFO] UBX grid: 32 x 3 x 7 (672 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,356 [INFO] Occupied surface voxels: 290
+2026-12-16 20:30:08,356 [INFO] Open/non-manifold input: using conservative surface-shell voxels (no solid fill)
+2026-12-16 20:30:08,359 [INFO] Component 42/50: 16 vertices, 18 triangles, bounds=[294.97296142578125, -57.409912109375, -413.735595703125]..[399.99969482421875, -40.5380859375, -393.57891845703125]
+2026-12-16 20:30:08,359 [INFO] UBX grid: 32 x 6 x 7 (1344 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,371 [INFO] Occupied surface voxels: 487
+2026-12-16 20:30:08,371 [INFO] Open/non-manifold input: using conservative surface-shell voxels (no solid fill)
+2026-12-16 20:30:08,374 [INFO] Component 43/50: 8 vertices, 12 triangles, bounds=[296.9194030761719, -47.613800048828125, 6.58349609375]..[311.1681823730469, -43.633949279785156, 67.21661376953125]
+2026-12-16 20:30:08,374 [INFO] UBX grid: 8 x 3 x 32 (768 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,382 [INFO] Occupied surface voxels: 588
+2026-12-16 20:30:08,382 [INFO] Exterior flood fill: visited 0 exterior cells; added 180 enclosed interior voxels
+2026-12-16 20:30:08,390 [INFO] Component 44/50: 12 vertices, 20 triangles, bounds=[298.33001708984375, -43.99091339111328, 54.8341064453125]..[304.052978515625, 90.12631225585938, 61.6082763671875]
+2026-12-16 20:30:08,391 [INFO] UBX grid: 2 x 32 x 2 (128 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,404 [INFO] Occupied surface voxels: 96
+2026-12-16 20:30:08,404 [INFO] Exterior flood fill: visited 32 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:08,406 [INFO] Component 45/50: 12 vertices, 20 triangles, bounds=[299.0976257324219, -43.90176010131836, 16.21893310546875]..[304.0674133300781, 88.37886047363281, 58.888702392578125]
+2026-12-16 20:30:08,406 [INFO] UBX grid: 2 x 32 x 11 (704 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,419 [INFO] Occupied surface voxels: 137
+2026-12-16 20:30:08,420 [INFO] Exterior flood fill: visited 567 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:08,424 [INFO] Component 46/50: 12 vertices, 20 triangles, bounds=[304.0482177734375, -43.69742965698242, 15.363800048828125]..[309.8941345214844, -38.049110412597656, 61.4759521484375]
+2026-12-16 20:30:08,424 [INFO] UBX grid: 5 x 4 x 32 (640 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,437 [INFO] Occupied surface voxels: 256
+2026-12-16 20:30:08,437 [INFO] Exterior flood fill: visited 384 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:08,445 [INFO] Component 47/50: 8 vertices, 12 triangles, bounds=[320.1905517578125, -47.61261749267578, 58.6290283203125]..[329.5996398925781, 109.892822265625, 62.387054443359375]
+2026-12-16 20:30:08,445 [INFO] UBX grid: 2 x 32 x 1 (64 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,453 [INFO] Occupied surface voxels: 64
+2026-12-16 20:30:08,454 [INFO] Exterior flood fill: visited 0 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:08,455 [INFO] Component 48/50: 8 vertices, 12 triangles, bounds=[320.19061279296875, -47.61452102661133, 67.96444702148438]..[329.5996398925781, 110.29759216308594, 92.0321044921875]
+2026-12-16 20:30:08,455 [INFO] UBX grid: 2 x 32 x 5 (320 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,463 [INFO] Occupied surface voxels: 120
+2026-12-16 20:30:08,463 [INFO] Exterior flood fill: visited 200 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:08,466 [INFO] Component 49/50: 8 vertices, 12 triangles, bounds=[320.9243469238281, 102.93373107910156, 62.386962890625]..[328.86572265625, 106.69183349609375, 70.47042846679688]
+2026-12-16 20:30:08,466 [INFO] UBX grid: 32 x 15 x 32 (15360 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,475 [INFO] Occupied surface voxels: 3660
+2026-12-16 20:30:08,475 [INFO] Exterior flood fill: visited 0 exterior cells; added 11700 enclosed interior voxels
+2026-12-16 20:30:08,484 [INFO] Component 50/50: 8 vertices, 12 triangles, bounds=[322.3296203613281, -42.61573791503906, 61.2008056640625]..[328.3794250488281, 103.70588684082031, 88.44110107421875]
+2026-12-16 20:30:08,484 [INFO] UBX grid: 2 x 32 x 6 (384 voxels), requested longest-axis resolution=32
+2026-12-16 20:30:08,492 [INFO] Occupied surface voxels: 288
+2026-12-16 20:30:08,492 [INFO] Exterior flood fill: visited 96 exterior cells; added 0 enclosed interior voxels
+2026-12-16 20:30:08,533 [WARNING] Requested UBX budget=150, but 180 boxes remain after lossless adjacent merges. Keeping resolution=32 and retaining 180 boxes rather than coarsening the grid or creating overlong collision boxes.
+2026-12-16 20:30:08,535 [INFO] UBX COMPLETE: 180 boxes; used resolution=32; occupied voxels=25460; grid=[[19, 5, 32], [32, 4, 5], [8, 2, 32], [32, 5, 6], [32, 3, 6], [2, 32, 1], [2, 32, 5], [32, 15, 32], [2, 32, 6], [32, 7, 2], [32, 1, 1], [8, 3, 32], [5, 4, 32], [2, 32, 11], [2, 32, 2], [32, 3, 27], [8, 2, 32], [2, 4, 32], [13, 3, 32], [32, 2, 12], [32, 2, 1], [32, 1, 1], [13, 3, 32], [8, 2, 32], [2, 4, 32], [13, 3, 32], [13, 3, 32], [2, 4, 32], [32, 2, 13], [32, 1, 1], [3, 3, 32], [3, 3, 32], [2, 4, 32], [3, 3, 32], [2, 4, 32], [3, 3, 32], [4, 2, 32], [11, 3, 32], [18, 5, 32], [7, 2, 32], [32, 3, 7], [32, 6, 7], [8, 3, 32], [2, 32, 2], [2, 32, 11], [5, 4, 32], [2, 32, 1], [2, 32, 5], [32, 15, 32], [2, 32, 6]]
+2026-12-16 20:30:08,536 [INFO] BOX 000 component=1 center=[-341.3929443359375, -60.297847747802734, 311.72650146484375] size=[117.2147216796875, 30.00012969970703, 204.0181884765625]
+2026-12-16 20:30:08,536 [INFO] BOX 001 component=2 center=[-9.1552734375e-05, -63.7760009765625, 148.25704956054688] size=[800.0003051757812, 93.043701171875, 124.97088623046875]
+2026-12-16 20:30:08,536 [INFO] BOX 002 component=3 center=[-343.437255859375, -60.297943115234375, -162.96685791015625] size=[113.1259765625, 30.00018310546875, 500.0247802734375]
+2026-12-16 20:30:08,536 [INFO] BOX 003 component=4 center=[-343.8252868652344, -48.974090576171875, -411.98003673553467] size=[112.34991455078125, 16.87188720703125, 3.510934829711914]
+2026-12-16 20:30:08,536 [INFO] BOX 004 component=4 center=[-343.8252868652344, -41.95222091674805, -401.90180492401123] size=[112.34991455078125, 2.8281478881835938, 16.64552879333496]
+2026-12-16 20:30:08,536 [INFO] BOX 005 component=4 center=[-343.8252868652344, -46.87722969055176, -394.8799352645874] size=[112.34991455078125, 7.021869659423828, 2.6017894744873047]
+2026-12-16 20:30:08,536 [INFO] BOX 006 component=5 center=[-343.7751770019531, -78.5002965927124, -403.6572570800781] size=[112.44976806640625, 3.5140552520751953, 20.15667724609375]
+2026-12-16 20:30:08,536 [INFO] BOX 007 component=5 center=[-343.7751770019531, -74.12193965911865, -394.87211894989014] size=[112.44976806640625, 5.242658615112305, 2.5864009857177734]
+2026-12-16 20:30:08,536 [INFO] BOX 008 component=6 center=[-327.7757873535156, 31.140289306640625, 60.50787353515625] size=[9.40924072265625, 157.50543212890625, 3.758056640625]
+2026-12-16 20:30:08,536 [INFO] BOX 009 component=7 center=[-327.7757568359375, 88.09145152568817, 72.89917206764221] size=[9.4091796875, 34.54328894615173, 9.869511127471924]
+2026-12-16 20:30:08,536 [INFO] BOX 010 component=7 center=[-327.7757568359375, 107.83047378063202, 70.43179428577423] size=[9.4091796875, 4.934755563735962, 4.934755563735962]
+2026-12-16 20:30:08,536 [INFO] BOX 011 component=7 center=[-327.7757568359375, 48.613407015800476, 77.83392763137817] size=[9.4091796875, 34.54328894615173, 9.869511127471924]
+2026-12-16 20:30:08,536 [INFO] BOX 012 component=7 center=[-327.7757568359375, 68.35242927074432, 75.36654984951019] size=[9.4091796875, 4.934755563735962, 4.934755563735962]
+2026-12-16 20:30:08,536 [INFO] BOX 013 component=7 center=[-327.7757568359375, 9.13536250591278, 82.76868319511414] size=[9.4091796875, 34.54328894615173, 9.869511127471924]
+2026-12-16 20:30:08,536 [INFO] BOX 014 component=7 center=[-327.7757568359375, 28.87438476085663, 80.30130541324615] size=[9.4091796875, 4.934755563735962, 4.934755563735962]
+2026-12-16 20:30:08,536 [INFO] BOX 015 component=7 center=[-327.7757568359375, -30.342682003974915, 87.40036332607269] size=[9.4091796875, 34.54328894615173, 9.263360261917114]
+2026-12-16 20:30:08,537 [INFO] BOX 016 component=7 center=[-327.7757568359375, -10.603659749031067, 85.23606097698212] size=[9.4091796875, 4.934755563735962, 4.934755563735962]
+2026-12-16 20:30:08,537 [INFO] BOX 017 component=8 center=[-327.77581787109375, 104.81291961669922, 66.42860412597656] size=[7.94140625, 3.7580108642578125, 8.083465576171875]
+2026-12-16 20:30:08,537 [INFO] BOX 018 component=9 center=[-328.23529052734375, -24.32533550262451, 74.82084655761719] size=[6.0499267578125, 36.58042335510254, 27.240386962890625]
+2026-12-16 20:30:08,537 [INFO] BOX 019 component=9 center=[-328.23529052734375, 12.255087852478027, 72.63203537464142] size=[6.0499267578125, 36.58042335510254, 22.862764596939087]
+2026-12-16 20:30:08,537 [INFO] BOX 020 component=9 center=[-328.23529052734375, 48.835511207580566, 70.34575891494751] size=[6.0499267578125, 36.58042335510254, 18.29021167755127]
+2026-12-16 20:30:08,537 [INFO] BOX 021 component=9 center=[-328.23529052734375, 85.4159345626831, 68.0594824552536] size=[6.0499267578125, 36.58042335510254, 13.717658758163452]
+2026-12-16 20:30:08,537 [INFO] BOX 022 component=10 center=[-1.6529388427734375, -10.862635135650635, 74.19677734375] size=[648.4050598144531, 60.78797435760498, 25.15869140625]
+2026-12-16 20:30:08,537 [INFO] BOX 023 component=10 center=[-1.6529388427734375, 56.63184881210327, 71.74876070022583] size=[648.4050598144531, 74.20099353790283, 20.26265811920166]
+2026-12-16 20:30:08,537 [INFO] BOX 024 component=11 center=[-1.6521453857421875, 98.98766326904297, 66.81416320800781] size=[644.8539123535156, 11.254104614257812, 13.899505615234375]
+2026-12-16 20:30:08,537 [INFO] ... 155 additional boxes listed in ubx_manifest.json
