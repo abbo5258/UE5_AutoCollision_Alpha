@@ -351,13 +351,13 @@ def choose_voxel_resolution(vertices: np.ndarray, faces: np.ndarray, precision: 
     not need to tune voxel dimensions or box-count budgets.
     """
     level = max(1, min(10, int(precision)))
-    base_resolution = 8.0 + (level - 1) * (88.0 / 9.0)
+    base_resolution = 4.0 + (level - 1) * (92.0 / 9.0)
     triangle_count = max(1, int(len(faces)))
     # More complex components can use a slightly denser grid; the modifier is
     # deliberately bounded so complexity never overrides the chosen precision.
     complexity = min(1.0, np.log1p(triangle_count) / np.log1p(5000.0))
     complexity_factor = 0.90 + 0.20 * float(complexity)
-    return max(8, min(96, int(round(base_resolution * complexity_factor))))
+    return max(4, min(96, int(round(base_resolution * complexity_factor))))
 
 
 def voxelize_and_merge(vertices: np.ndarray, faces: np.ndarray, resolution: int,
