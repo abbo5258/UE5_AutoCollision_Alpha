@@ -1,0 +1,17 @@
+UE5 Auto Collision Alpha - Fix3
+
+本次修复：
+1. 补充 charset-normalizer 依赖。Trimesh 读取非 UTF-8 OBJ/MTL 时会使用它检测本地代码页编码。
+2. 安装器将该依赖安装到插件自己的 .venv，不会安装到系统 Python。
+3. 增加 Repair_Charset_Normalizer.bat，适合已经安装过 Alpha/Fix2 的用户，只修复当前插件虚拟环境。
+4. Worker 会在开始读取模型前检查该依赖，并把依赖版本写入 coacd_log.txt。
+
+已安装过 Fix2 的用户：
+- 解压 Fix3 覆盖原 UE5_AutoCollision_Alpha 文件夹（保留 .venv 文件夹，不要删除）。
+- 双击 Repair_Charset_Normalizer.bat。
+- 看到 [SUCCESS] 后重新打开 3ds Max，重新生成 UCX。
+
+首次安装用户：
+- 双击 Install_CoACD_Environment.bat。
+
+注意：此修复针对日志中明确报告的 charset_normalizer 缺失问题。修复后如果 CoACD 继续报告其他几何/算法错误，请再发送新的 coacd_log.txt。

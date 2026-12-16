@@ -1,0 +1,14 @@
+UE5 Auto Collision Alpha - Fix4 依赖修复说明
+
+本补丁针对 coacd_log.txt 中的错误：ModuleNotFoundError: No module named 'PIL'。
+
+操作：
+1. 将压缩包中的 Scripts\coacd_worker.py 覆盖到原插件同名位置。
+2. 将 Repair_Dependencies.bat 放到插件根目录（与 .venv 文件夹同级）。
+3. 双击 Repair_Dependencies.bat。
+4. 看到 [SUCCESS] 后，重新打开 3ds Max 并测试。
+
+不需要删除 .venv，不需要重新安装 Python，不需要重新安装 3ds Max。
+完整安装器也已更新，今后全新安装时会同时安装 Pillow。
+
+注意：此补丁只解决当前日志明确指出的 Pillow 缺失问题；尚未证明 CoACD 已成功完成分解，下一轮仍需检查新的 coacd_log.txt。

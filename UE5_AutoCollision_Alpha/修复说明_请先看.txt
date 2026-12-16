@@ -1,0 +1,11 @@
+﻿本次修复 2：
+
+1. 修复启动插件.ms 顶层 local 声明导致的 MAXScript 编译错误。
+2. 重写 Install_CoACD_Environment.bat：ASCII 无 BOM、CRLF 换行，避免 CMD 把文件头读成乱码。
+3. 自动检测可用的 64 位 Python 3.9+，优先使用 PATH 中的 python（你的 Python 3.14 可用），找不到再尝试 py -3。
+4. 创建并使用插件目录内的 .venv，不再把插件依赖有意安装到全局 Python。
+5. Worker 改为直接使用 CoACD 1.0.14 的 run_coacd 参数，最大凸包数量与阈值会真正传入。
+
+安装：先关闭 3ds Max；建议将旧插件文件夹改名备份；把本压缩包解压到 scripts 目录；双击 Install_CoACD_Environment.bat；成功后在 Max 中运行“启动插件.ms”。
+
+注意：本次修复解决了截图中明确的两个启动问题，但仍需在你的 3ds Max 2024 中验证 OBJ 导入导出坐标与实际碰撞结果。

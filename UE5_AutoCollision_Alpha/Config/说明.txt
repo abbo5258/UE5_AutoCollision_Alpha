@@ -1,0 +1,9 @@
+﻿配置说明（Alpha 安装修正版）
+
+Python 环境固定在插件根目录：
+<插件目录>\.venv\Scripts\python.exe
+
+后台程序位于：
+<插件目录>\Scripts\coacd_worker.py
+
+如果 Python 安装在其他位置，可在 Max 面板中使用“...”指定 python.exe。
