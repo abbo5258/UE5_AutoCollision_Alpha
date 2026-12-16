@@ -29,8 +29,8 @@ def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Voxel + greedy merge UBX worker")
     p.add_argument("--input", required=True)
     p.add_argument("--output-dir", required=True)
-    p.add_argument("--resolution", type=int, default=32)
-    p.add_argument("--max-boxes", type=int, default=64)
+    p.add_argument("--precision", type=int, default=5,
+                   help="UBX quality level 1 (coarse/fewer boxes) to 10 (fine/more boxes); voxel resolution is selected automatically")
     p.add_argument("--progress-file", default="")
     p.add_argument("--log", default="")
     return p.parse_args()
@@ -274,6 +274,9 @@ def fill_enclosed_by_exterior_flood(surface: np.ndarray, progress_file: str = ""
     boundary[:, :, -1] = True
 
     seeds = np.flatnonzero((boundary & free).ravel())
+    if seeds.size == 0:
+        logging.warning("Exterior flood fill has no empty boundary seed; skipping solid fill to avoid filling the component AABB")
+        return surface.copy()
     outside_flat = outside.ravel()
     free_flat = free.ravel()
     outside_flat[seeds] = True
@@ -321,6 +324,9 @@ def fill_enclosed_by_exterior_flood(surface: np.ndarray, progress_file: str = ""
             # the progress file fresh and documents that work is still ongoing.
             progress(progress_file, 62, "FILL", "marquee")
 
+    if visited_count == 0:
+        logging.warning("Exterior flood fill visited zero cells; keeping surface shell instead of filling the entire component AABB")
+        return surface.copy()
     solid = ~outside
     added = int(solid.sum()) - int(surface.sum())
     logging.info("Exterior flood fill: visited %d exterior cells; added %d enclosed interior voxels",
@@ -337,6 +343,23 @@ def slab_free(occupied: np.ndarray, visited: np.ndarray, x0: int, x1: int,
     return bool(np.all(block))
 
 
+def choose_voxel_resolution(vertices: np.ndarray, faces: np.ndarray, precision: int) -> int:
+    """Choose a per-component voxel resolution from the user-facing quality level.
+
+    Precision is the only UBX quality control exposed in the Max UI. The worker
+    adapts the actual grid to both that level and mesh complexity, so users do
+    not need to tune voxel dimensions or box-count budgets.
+    """
+    level = max(1, min(10, int(precision)))
+    base_resolution = 8.0 + (level - 1) * (88.0 / 9.0)
+    triangle_count = max(1, int(len(faces)))
+    # More complex components can use a slightly denser grid; the modifier is
+    # deliberately bounded so complexity never overrides the chosen precision.
+    complexity = min(1.0, np.log1p(triangle_count) / np.log1p(5000.0))
+    complexity_factor = 0.90 + 0.20 * float(complexity)
+    return max(8, min(96, int(round(base_resolution * complexity_factor))))
+
+
 def voxelize_and_merge(vertices: np.ndarray, faces: np.ndarray, resolution: int,
                        progress_file: str):
     src_min = vertices.min(axis=0)
@@ -346,13 +369,18 @@ def voxelize_and_merge(vertices: np.ndarray, faces: np.ndarray, resolution: int,
     if longest <= 1e-12:
         raise ValueError("Degenerate model bounds")
     cell = longest / float(resolution)
-    dims = np.maximum(1, np.ceil(extent / cell).astype(np.int32))
-    dims = np.minimum(dims, resolution)
+    # Add one guaranteed-empty voxel layer on every side of the source bounds.
+    # Flood fill must start in exterior space; without padding, a surface that
+    # touches all six grid boundaries can leave no flood-fill seed at all.
+    inner_dims = np.maximum(1, np.ceil(extent / cell).astype(np.int32))
+    inner_dims = np.minimum(inner_dims, resolution)
+    dims = inner_dims + 2
+    grid_min = src_min - cell
     nx, ny, nz = int(dims[0]), int(dims[1]), int(dims[2])
     voxel_count = nx * ny * nz
     if voxel_count > MAX_VOXELS:
         raise ValueError(f"Voxel grid too large: {voxel_count:,} > {MAX_VOXELS:,}; lower UBX resolution")
-    logging.info("UBX grid: %d x %d x %d (%d voxels), requested longest-axis resolution=%d",
+    logging.info("UBX grid: %d x %d x %d (%d voxels; includes 1-cell exterior padding on all sides), requested longest-axis resolution=%d",
                  nx, ny, nz, voxel_count, resolution)
     occupied = np.zeros((nz, ny, nx), dtype=bool)
     half = np.array([cell * 0.5, cell * 0.5, cell * 0.5], dtype=np.float64)
@@ -366,12 +394,15 @@ def voxelize_and_merge(vertices: np.ndarray, faces: np.ndarray, resolution: int,
         # SAT then decides whether the triangle touches each candidate cell.
         # The previous floor/ceil-minus-one rule could produce high < low for
         # zero-thickness axis-aligned faces and silently drop those triangles.
-        q_min = (tri.min(axis=0) - src_min) / cell
-        q_max = (tri.max(axis=0) - src_min) / cell
+        q_min = (tri.min(axis=0) - grid_min) / cell
+        q_max = (tri.max(axis=0) - grid_min) / cell
         low_xyz = np.ceil(q_min - 1e-9).astype(np.int32) - 1
         high_xyz = np.floor(q_max + 1e-9).astype(np.int32)
-        low_xyz = np.minimum(np.maximum(low_xyz, 0), dims - 1)
-        high_xyz = np.minimum(np.maximum(high_xyz, 0), dims - 1)
+        # Keep all geometry voxels inside the non-padding grid range [1, dims-2].
+        # SAT is inclusive, so cells that merely touch a triangle on the source AABB
+        # boundary must not consume the guaranteed-empty exterior padding layer.
+        low_xyz = np.minimum(np.maximum(low_xyz, 1), dims - 2)
+        high_xyz = np.minimum(np.maximum(high_xyz, 1), dims - 2)
         if np.any(high_xyz < low_xyz):
             continue
         ix, iy, iz = np.meshgrid(
@@ -381,9 +412,9 @@ def voxelize_and_merge(vertices: np.ndarray, faces: np.ndarray, resolution: int,
             indexing="ij",
         )
         centers = np.column_stack((
-            src_min[0] + (ix.ravel() + 0.5) * cell,
-            src_min[1] + (iy.ravel() + 0.5) * cell,
-            src_min[2] + (iz.ravel() + 0.5) * cell,
+            grid_min[0] + (ix.ravel() + 0.5) * cell,
+            grid_min[1] + (iy.ravel() + 0.5) * cell,
+            grid_min[2] + (iz.ravel() + 0.5) * cell,
         ))
         hit = triangle_box_overlap_many(tri, centers, half)
         if np.any(hit):
@@ -425,10 +456,11 @@ def voxelize_and_merge(vertices: np.ndarray, faces: np.ndarray, resolution: int,
                     end_y += 1
                 visited[z:end_z + 1, y:end_y + 1, x:end_x + 1] = True
 
-                # Clip the outermost cells to the original AABB. This prevents
-                # voxel-grid rounding from making the UBX set exceed source bounds.
-                bmin = src_min + np.array([x, y, z], dtype=np.float64) * cell
-                bmax = src_min + np.array([end_x + 1, end_y + 1, end_z + 1], dtype=np.float64) * cell
+                # Clip padding cells and voxel-grid rounding to the original AABB.
+                # The exterior padding is only for flood-fill connectivity and
+                # must never become part of an output collision box.
+                bmin = grid_min + np.array([x, y, z], dtype=np.float64) * cell
+                bmax = grid_min + np.array([end_x + 1, end_y + 1, end_z + 1], dtype=np.float64) * cell
                 bmin = np.maximum(bmin, src_min)
                 bmax = np.minimum(bmax, src_max)
                 size = np.maximum(bmax - bmin, 1e-6)
@@ -499,43 +531,39 @@ def main() -> int:
         vertices, faces = read_obj_geometry(input_path)
         logging.info("Input: %d vertices, %d triangles; bounds=%s..%s",
                      len(vertices), len(faces), vertices.min(axis=0).tolist(), vertices.max(axis=0).tolist())
-        requested_resolution = max(8, min(96, int(args.resolution)))
-        max_boxes = max(1, min(512, int(args.max_boxes)))
+        precision = max(1, min(10, int(args.precision)))
         components = connected_face_components(vertices, faces)
         if not components:
             raise RuntimeError("Mesh contains no connected triangle components")
         logging.info("Detected %d connected mesh component(s); each will be voxelized independently to prevent cross-gap filling",
                      len(components))
 
-        # Always keep the requested grid resolution. Older builds reduced the
-        # resolution repeatedly to force max_boxes; this enlarged voxels and
-        # could create long boxes that bridge narrow gaps. We now prefer fit.
-        resolution = requested_resolution
+        # Select voxel resolution automatically for each connected component.
+        # The precision control replaces both manual voxel resolution and the
+        # old target-box budget; box count now follows the chosen detail level.
         boxes = []
         total_surface_voxels = 0
         component_grid_dims = []
+        component_resolutions = []
         for component_index, (comp_vertices, comp_faces) in enumerate(components, start=1):
             logging.info("Component %d/%d: %d vertices, %d triangles, bounds=%s..%s",
                          component_index, len(components), len(comp_vertices), len(comp_faces),
                          comp_vertices.min(axis=0).tolist(), comp_vertices.max(axis=0).tolist())
+            resolution = choose_voxel_resolution(comp_vertices, comp_faces, precision)
+            logging.info("Component %d: automatic voxel resolution=%d (precision=%d/10, triangles=%d)",
+                         component_index, resolution, precision, len(comp_faces))
             comp_boxes, comp_voxels, comp_dims = voxelize_and_merge(
                 comp_vertices, comp_faces, resolution, args.progress_file)
             boxes.extend((center, size, bmin, bmax, component_index)
                          for center, size, bmin, bmax in comp_boxes)
             total_surface_voxels += comp_voxels
             component_grid_dims.append(list(comp_dims))
+            component_resolutions.append(int(resolution))
 
         raw_box_count = len(boxes)
         boxes = merge_exactly_adjacent_boxes(boxes)
-        if len(boxes) > max_boxes:
-            logging.warning(
-                "Requested UBX budget=%d, but %d boxes remain after lossless adjacent merges. "
-                "Keeping resolution=%d and retaining %d boxes rather than coarsening the grid "
-                "or creating overlong collision boxes.",
-                max_boxes, len(boxes), resolution, len(boxes))
-        else:
-            logging.info("UBX box budget met: requested=%d, output=%d (raw=%d)",
-                         max_boxes, len(boxes), raw_box_count)
+        logging.info("UBX precision=%d/10: generated %d boxes after lossless adjacent merging (raw=%d); per-component resolutions=%s",
+                     precision, len(boxes), raw_box_count, component_resolutions)
 
         if not boxes:
             raise RuntimeError("No UBX boxes generated")
@@ -545,13 +573,12 @@ def main() -> int:
                 values = [*center.tolist(), *size.tolist()]
                 f.write(",".join(f"{float(v):.17g}" for v in values) + "\n")
         manifest = {
-            "algorithm": "rne_collision_bake voxel/SAT + deterministic greedy merge (Python adaptation; relative SAT tolerance; exterior flood fill; per-component isolated; exact adjacent merge only)",
-            "requested_resolution": requested_resolution,
-            "used_resolution": resolution,
-            "max_boxes_requested_as_quality_budget": max_boxes,
+            "algorithm": "rne_collision_bake voxel/SAT + deterministic greedy merge (Python adaptation; adaptive per-component voxel resolution; exterior padding/flood fill; exact adjacent merge only)",
+            "precision_level": precision,
+            "resolution_selection": "automatic per connected component from precision level and triangle count",
+            "component_resolutions": component_resolutions,
             "box_count_before_lossless_merge": raw_box_count,
             "box_count": len(boxes),
-            "box_budget_exceeded": len(boxes) > max_boxes,
             "surface_voxels": total_surface_voxels,
             "component_count": len(components),
             "component_grid_dims": component_grid_dims,
@@ -563,8 +590,8 @@ def main() -> int:
                       for c, s, lo, hi, cid in boxes],
         }
         (output_dir / "ubx_manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
-        logging.info("UBX COMPLETE: %d boxes; used resolution=%d; occupied voxels=%d; grid=%s",
-                     len(boxes), resolution, total_surface_voxels, component_grid_dims)
+        logging.info("UBX COMPLETE: %d boxes; precision=%d/10; component resolutions=%s; occupied voxels=%d; grid=%s",
+                     len(boxes), precision, component_resolutions, total_surface_voxels, component_grid_dims)
         for i, (c, s, lo, hi, component_id) in enumerate(boxes[:25]):
             logging.info("BOX %03d component=%d center=%s size=%s", i, component_id, c.tolist(), s.tolist())
         if len(boxes) > 25:
